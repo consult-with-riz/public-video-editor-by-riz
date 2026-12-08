@@ -1,0 +1,21 @@
+{
+  "name": "silent-data-reel",
+  "version": "1.0.0",
+  "description": "Riz: \"Can you design a new experiment which may not involve my video?\" Then: \"Can we not try something other than p5.brush?\" and \"You can decide yourself.\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/geist-mono": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "gsap": "^3.15.1",
+    "puppeteer-core": "^26.0.0",
+    "three": "^0.187.0"
+  }
+}

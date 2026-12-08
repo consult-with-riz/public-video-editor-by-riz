@@ -1,0 +1,41 @@
+export type Segment = {kind?: 'teaser' | 'main' | 'freeze'; src_in: number; src_out: number; out_start: number; out_end: number; zoom: number; push?: number; volume?: number; note: string; transition?: 'whip' | 'zoomblur' | 'flash' | 'glow' | null; transition_out?: string | null; speed?: number; mirror?: boolean; offset?: [number, number]; overscale?: number};
+export type Graphic = {kind: string; at: number; dur: number; full?: boolean; cues?: Record<string, number>; props?: Record<string, any>};
+export type Impact = {at: number; zoom: number; shake: boolean};
+export type Caption = {start: number; end: number; speaker: string; text: string; new_turn: boolean; emphasis?: string[]; kind?: 'teaser' | 'freeze'};
+export type Popup = {at: number; kind: 'name' | 'stat' | 'emoji' | 'slam'; title?: string; subtitle?: string; content?: string; hold_s: number; pos?: {x: number; y: number}};
+export type Sfx = {at: number; start?: number; sound: string; db: number; file: string};
+export type Plan = {
+  platform: 'instagram' | 'linkedin';
+  format: {width: number; height: number; fps: number};
+  source_info: {width: number; height: number};
+  crop: {x: number; y: number; w: number; h: number};
+  face_centre_y: number;
+  source_volume?: number;
+  fade_out_s?: number;
+  caption_colours?: Record<string, string>;
+  caption_size?: number;
+  caption_font?: string;
+  caption_y?: number;
+  caption_case?: string;
+  caption_emphasis?: {weight?: number; colour?: string; size?: number};
+  duration: number;
+  segments: Segment[];
+  captions: Caption[];
+  title: {lines: string[]; hold_s: number; start?: number; style?: string | null} | null;
+  impacts?: Impact[];
+  graphics?: Graphic[];
+  popups: Popup[];
+  audio: {music: null | {file: string; db_under_voice: number; duck_db: number; offset_s?: number; plays?: {start: number; end: number; offset: number}[]}; speech: [number, number][]; sfx: Sfx[]};
+  music_on: boolean;
+  band?: {y: number; h: number} | null;
+  captions_off?: boolean;
+  ending?: 'hard' | 'ease';
+  // which layers to draw (an export renders each one on its own; omitted = everything)
+  layers?: {video?: boolean; voice?: boolean; captions?: boolean; graphics?: boolean; music?: boolean; sfx?: boolean};
+  style: {
+    captions: {style: 'outline' | 'box'; size_px: number; stroke_px: number; box: boolean};
+    colours: {text: string; accent: string; caption_box: string};
+    caption_band: string;
+  };
+  video_src: string;
+};

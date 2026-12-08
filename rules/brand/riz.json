@@ -1,0 +1,108 @@
+{
+ "name": "riz",
+ "note": "Riz's personal brand, taken from his websites (riz-ai-content-creator-website design.md, aiwithriz sites): same colours, same type, same easing, so the reels look like they come from the same person as the site.",
+ "colours": {
+  "ink": "#22332C",
+  "cream": "#F1EBDE",
+  "paper": "#F5F0E8",
+  "coral": "#EA6A47",
+  "coral_bright": "#FF5C35",
+  "amber": "#D79A36",
+  "muted": "#8A857B",
+  "white": "#FFFFFF"
+ },
+ "fonts": {
+  "display": {
+   "family": "Montserrat",
+   "weights": [
+    800,
+    900
+   ],
+   "use": "numbers, labels, hook words"
+  },
+  "serif": {
+   "family": "Fraunces",
+   "style": "italic",
+   "weights": [
+    400,
+    600
+   ],
+   "use": "the human line: a quote, a reaction, an aside"
+  },
+  "mono": {
+   "family": "Geist Mono",
+   "weights": [
+    500,
+    700
+   ],
+   "use": "small uppercase meta: names, places, status (TALLINN · RUUM)"
+  }
+ },
+ "ease": "cubic-bezier(.2,.7,.2,1)",
+ "captions": {
+  "instagram": {
+   "font": "display",
+   "weight": 800,
+   "size_px": 70,
+   "colour": "white",
+   "emphasis": "serif italic in cream",
+   "box": false
+  },
+  "linkedin": {
+   "font": "display",
+   "weight": 700,
+   "size_px": 50,
+   "colour": "white",
+   "emphasis": "serif italic",
+   "box": false
+  },
+  "youtube": {
+   "font": "display",
+   "weight": 700,
+   "size_px": 50,
+   "colour": "white",
+   "emphasis": "serif italic",
+   "box": false
+  }
+ },
+ "sound": {
+  "note": "Riz picked these by ear on 5 Nov (sampler on test-5, his voice only, each sound on the real moment). A role is a job a sound does; the director uses the role's sound by default and names a different one only with a reason. db is the cue level in the cut file (the file peaks at -1 dBFS, so db+1 is the peak). Levels re-set 5 Nov after the first render with music: Riz picked them with no music under, so the jump tick (-19) vanished under a bed: -7 clears the music by 4 dB (it is a 0.07s transient, so the 0.4s level check dilutes it) and is still a soft air tick; the step swish -14; the turn sub drop -17 (it ran 4 dB over the voice at -12).",
+  "roles": {
+   "step": {
+    "sound": "es-swish-soft",
+    "db": -14,
+    "when": "framing step: under a punch-in or zoom change"
+   },
+   "jump": {
+    "sound": "es-hover-tick-air",
+    "db": -7,
+    "when": "plain jump cut: a near-silent tick that marks the beat"
+   },
+   "arrive": {
+    "sound": "es-riser-snatch",
+    "db": -16,
+    "when": "a graphic arrives: a short lift into it"
+   },
+   "label": {
+    "sound": "es-knock-wood",
+    "db": -11,
+    "when": "a label or element lands on a graphic (Riz: wants louder than -16)"
+   },
+   "turn": {
+    "sound": "es-pro-sub-drop-soft",
+    "db": -17,
+    "when": "the turn: the line the reel is built for"
+   },
+   "payoff": {
+    "sound": "es-reverse-swell-dark",
+    "db": -14,
+    "when": "a swell that pulls into the last line, with the music out"
+   },
+   "ending": {
+    "sound": "es-cut-hit-air",
+    "db": -12,
+    "when": "a hard-cut ending: on the cut to black"
+   }
+  }
+ }
+}

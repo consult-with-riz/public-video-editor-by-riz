@@ -1,0 +1,11 @@
+{
+  "title": "The money never had a job",
+  "lines": [
+    {"id": "first",   "text": "Money comes in on the first.", "pause": 0.35},
+    {"id": "twenty",  "text": "By the twentieth, it's already somewhere else.", "pause": 0.5},
+    {"id": "where",   "text": "Rent. Groceries. A gift for your mum you didn't plan for, and would never skip.", "pause": 0.6},
+    {"id": "nojob",   "text": "Nobody's careless here. The money just never had a job.", "pause": 0.6},
+    {"id": "give",    "text": "So give some of it one. Ten percent, the day it lands, into an account you don't touch.", "pause": 0.6},
+    {"id": "cushion", "text": "A year later, it's not a fortune. It's a cushion. And a cushion changes how you walk into every room.", "pause": 1.2}
+  ]
+}

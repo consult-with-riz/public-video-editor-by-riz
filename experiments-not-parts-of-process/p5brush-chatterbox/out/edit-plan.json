@@ -1,0 +1,251 @@
+{
+ "groups": [
+  {
+   "name": "01-money-struck",
+   "from": 0,
+   "to": 4.856
+  },
+  {
+   "name": "03-clock-optional",
+   "from": 0.3,
+   "to": 4.856
+  },
+  {
+   "name": "02-timing",
+   "from": 3.35,
+   "to": 4.856
+  },
+  {
+   "name": "04-calendar",
+   "from": 4.856,
+   "to": 16.686
+  },
+  {
+   "name": "05-month-drains",
+   "from": 5.886,
+   "to": 16.686
+  },
+  {
+   "name": "06-twentieth-circled",
+   "from": 6.986000000000001,
+   "to": 16.686
+  },
+  {
+   "name": "07-spending-order",
+   "from": 8.322999999999999,
+   "to": 16.686
+  },
+  {
+   "name": "08-savings-label",
+   "from": 13.723,
+   "to": 16.686
+  },
+  {
+   "name": "09-uturn-optional",
+   "from": 15.522,
+   "to": 16.686
+  },
+  {
+   "name": "10-business-bar",
+   "from": 16.686,
+   "to": 23.538999999999998
+  },
+  {
+   "name": "11-profit-sliver",
+   "from": 19.456,
+   "to": 23.538999999999998
+  },
+  {
+   "name": "12-salary-bar",
+   "from": 21.816,
+   "to": 23.538999999999998
+  },
+  {
+   "name": "13-payday-bar",
+   "from": 23.538999999999998,
+   "to": 30.092
+  },
+  {
+   "name": "14-day1-optional",
+   "from": 23.729,
+   "to": 30.092
+  },
+  {
+   "name": "15-slice-into-jar",
+   "from": 24.608999999999998,
+   "to": 30.092
+  },
+  {
+   "name": "16-ten-percent",
+   "from": 26.029,
+   "to": 30.092
+  },
+  {
+   "name": "17-fifteen-percent-optional",
+   "from": 27.029,
+   "to": 30.092
+  },
+  {
+   "name": "18-jar-lid",
+   "from": 28.509,
+   "to": 30.092
+  },
+  {
+   "name": "19-closed-eye-optional",
+   "from": 29.168999999999997,
+   "to": 30.092
+  },
+  {
+   "name": "20-calendar-again",
+   "from": 30.092,
+   "to": 33.493
+  },
+  {
+   "name": "21-month-lasts",
+   "from": 30.092,
+   "to": 33.493
+  },
+  {
+   "name": "22-save-spend-optional",
+   "from": 30.322,
+   "to": 33.493
+  },
+  {
+   "name": "23-twelve-jars",
+   "from": 33.493,
+   "to": 38.806000000000004
+  },
+  {
+   "name": "24-options",
+   "from": 37.663,
+   "to": 38.806000000000004
+  },
+  {
+   "name": "25-salary-stops",
+   "from": 38.806000000000004,
+   "to": 1000000000
+  },
+  {
+   "name": "26-jar-stays-full",
+   "from": 39.00600000000001,
+   "to": 1000000000
+  },
+  {
+   "name": "27-offer-letter",
+   "from": 43.176,
+   "to": 1000000000
+  },
+  {
+   "name": "28-no",
+   "from": 45.236,
+   "to": 1000000000
+  }
+ ],
+ "sfx": [
+  [
+   2.2,
+   "label"
+  ],
+  [
+   3.95,
+   "label"
+  ],
+  [
+   4.856,
+   "jump"
+  ],
+  [
+   4.876,
+   "arrive"
+  ],
+  [
+   7.386,
+   "label"
+  ],
+  [
+   13.923,
+   "label"
+  ],
+  [
+   15.622,
+   "turn"
+  ],
+  [
+   16.686,
+   "jump"
+  ],
+  [
+   16.706,
+   "arrive"
+  ],
+  [
+   19.756,
+   "label"
+  ],
+  [
+   23.539,
+   "jump"
+  ],
+  [
+   23.629,
+   "arrive"
+  ],
+  [
+   26.479,
+   "label"
+  ],
+  [
+   28.909,
+   "label"
+  ],
+  [
+   30.092,
+   "jump"
+  ],
+  [
+   31.822,
+   "label"
+  ],
+  [
+   33.493,
+   "jump"
+  ],
+  [
+   33.513,
+   "arrive"
+  ],
+  [
+   38.163,
+   "label"
+  ],
+  [
+   38.856,
+   "payoff"
+  ],
+  [
+   38.806,
+   "jump"
+  ],
+  [
+   41.136,
+   "label"
+  ],
+  [
+   42.216,
+   "label"
+  ],
+  [
+   42.876,
+   "arrive"
+  ],
+  [
+   45.336,
+   "label"
+  ],
+  [
+   47.06,
+   "ending"
+  ]
+ ],
+ "end": 47.08
+}

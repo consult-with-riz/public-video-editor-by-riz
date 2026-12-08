@@ -1,0 +1,307 @@
+{
+ "subcategory": "reaction/green-screen",
+ "platform": "instagram",
+ "basis": "2 references tagged instagram",
+ "feel": "As energetic as the references. The subcategory's fingerprint is followed as measured.",
+ "format": {
+  "default": {
+   "width": 1080,
+   "height": 1920,
+   "aspect": "9:16"
+  },
+  "allowed": [
+   "9:16"
+  ],
+  "length_s": {
+   "min": 15,
+   "sweet": [
+    20,
+    60
+   ],
+   "max": 90
+  }
+ },
+ "safe_zone_px": {
+  "top": 250,
+  "bottom": 440,
+  "left": 60,
+  "right": 120,
+  "note": "Keep captions, faces and key graphics out of these margins: Instagram's header, caption, audio row and buttons sit there."
+ },
+ "targets": {
+  "intensity_score": {
+   "target": 43.5,
+   "min": 24.0,
+   "max": 63.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "intensity_band": {
+   "target": "flashy",
+   "from": "references",
+   "references_agree": false
+  },
+  "duration_s": {
+   "target": 66.035,
+   "min": 47.2,
+   "max": 84.87,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_count": {
+   "target": 22.5,
+   "min": 5.0,
+   "max": 40.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_median_s": {
+   "target": 9.625,
+   "min": 0.88,
+   "max": 18.37,
+   "from": "references",
+   "references_agree": false
+  },
+  "shot_mean_s": {
+   "target": 9.075,
+   "min": 1.18,
+   "max": 16.97,
+   "from": "references",
+   "references_agree": false
+  },
+  "cuts_per_10s": {
+   "target": 4.365,
+   "min": 0.47,
+   "max": 8.26,
+   "from": "references",
+   "references_agree": false
+  },
+  "first_cut_at_s": {
+   "target": 5.217,
+   "min": 0.567,
+   "max": 9.867,
+   "from": "references",
+   "references_agree": false
+  },
+  "cuts_in_first_3s": {
+   "target": 2.0,
+   "min": 0.0,
+   "max": 4.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "first_word_at_s": {
+   "target": 0.01,
+   "min": 0.0,
+   "max": 0.02,
+   "from": "references",
+   "references_agree": true
+  },
+  "jump_cut_share": {
+   "target": 0.505,
+   "min": 0.5,
+   "max": 0.51,
+   "from": "references",
+   "references_agree": true
+  },
+  "punch_in_share": {
+   "target": 0.015,
+   "min": 0.0,
+   "max": 0.03,
+   "from": "references",
+   "references_agree": true
+  },
+  "new_shot_share": {
+   "target": 0.48,
+   "min": 0.46,
+   "max": 0.5,
+   "from": "references",
+   "references_agree": true
+  },
+  "static_shot_share": {
+   "target": 0.7,
+   "min": 0.4,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "handheld_shot_share": {
+   "target": 0.01,
+   "min": 0.0,
+   "max": 0.02,
+   "from": "references",
+   "references_agree": true
+  },
+  "moving_shot_share": {
+   "target": 0.07,
+   "min": 0.0,
+   "max": 0.14,
+   "from": "references",
+   "references_agree": true
+  },
+  "audio_verdict": {
+   "target": "voice + music bed",
+   "from": "references",
+   "references_agree": false
+  },
+  "speech_coverage": {
+   "target": 0.905,
+   "min": 0.88,
+   "max": 0.93,
+   "from": "references",
+   "references_agree": true
+  },
+  "words_per_minute": {
+   "target": 199.5,
+   "min": 173.0,
+   "max": 226.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "pauses_over_0_4s": {
+   "target": 6.5,
+   "min": 1.0,
+   "max": 12.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "tempo_bpm": {
+   "target": 117.5,
+   "min": 117.5,
+   "max": 117.5,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_share": {
+   "target": 0.73,
+   "min": 0.73,
+   "max": 0.73,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_lift": {
+   "target": 0.83,
+   "min": 0.83,
+   "max": 0.83,
+   "from": "references",
+   "references_agree": true
+  },
+  "sound_hit_on_cut_share": {
+   "target": 0.335,
+   "min": 0.0,
+   "max": 0.67,
+   "from": "references",
+   "references_agree": false
+  },
+  "loudness_lufs": {
+   "target": -14.3,
+   "min": -14.5,
+   "max": -14.1,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_on_screen_share": {
+   "target": 0.925,
+   "min": 0.91,
+   "max": 0.94,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_words_median": {
+   "target": 3.5,
+   "min": 3.0,
+   "max": 4.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_duration_median_s": {
+   "target": 0.5,
+   "min": 0.4,
+   "max": 0.6,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_band": {
+   "target": "middle",
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_case": {
+   "target": "mixed",
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_line_height_px": {
+   "target": 81.0,
+   "min": 79.0,
+   "max": 83.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_highlight_colour": {
+   "target": "#ffe000",
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_highlight_word_share": {
+   "target": 0.105,
+   "min": 0.05,
+   "max": 0.16,
+   "from": "references",
+   "references_agree": true
+  },
+  "captions_follow_speech": {
+   "target": 0.56,
+   "min": 0.51,
+   "max": 0.61,
+   "from": "references",
+   "references_agree": true
+  },
+  "has_title_card": {
+   "target": "no",
+   "from": "references",
+   "references_agree": true
+  },
+  "brightness": {
+   "target": 130.85,
+   "min": 128.6,
+   "max": 133.1,
+   "from": "references",
+   "references_agree": true
+  },
+  "contrast": {
+   "target": 58.7,
+   "min": 57.5,
+   "max": 59.9,
+   "from": "references",
+   "references_agree": true
+  },
+  "saturation": {
+   "target": 55.35,
+   "min": 53.4,
+   "max": 57.3,
+   "from": "references",
+   "references_agree": true
+  },
+  "warmth": {
+   "target": 21.8,
+   "min": 20.2,
+   "max": 23.4,
+   "from": "references",
+   "references_agree": true
+  },
+  "shadows_p5": {
+   "target": 29.05,
+   "min": 25.0,
+   "max": 33.1,
+   "from": "references",
+   "references_agree": true
+  }
+ },
+ "rules": [
+  "Follow the subcategory fingerprint: pacing, captions, sound and colour as the references do them.",
+  "Captions always on; most people watch muted at first."
+ ],
+ "banned": [],
+ "platform_status": "Format values are working defaults; check them against a phone before relying on them."
+}

@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden;font-family:-apple-system,"SF Pro Text",sans-serif}
+#card{position:absolute;left:40px;top:1026px;width:1000px;height:204px;box-sizing:border-box;padding:14px 24px 0;border-radius:14px;
+  background:rgba(13,17,23,.93);border:1px solid #30363d;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#e6edf3;overflow:hidden}
+#hd{display:flex;align-items:center;gap:12px;height:44px}
+#hd b{font-size:23px;font-weight:700}
+.chip{font:700 17px ui-monospace,"SF Mono",Menlo,monospace;padding:4px 12px;border-radius:999px;white-space:nowrap}
+#repo{background:rgba(61,220,132,.14);color:#3DDC84;border:1px solid rgba(61,220,132,.5)}
+#eq{margin-left:auto;position:relative;height:34px;width:260px}
+#eq div{position:absolute;right:0;top:0;background:#3DDC84;color:#0d1117;font:800 19px -apple-system,sans-serif;padding:5px 14px;border-radius:999px;white-space:nowrap}
+#win{position:relative;height:138px;overflow:hidden;margin:0 -24px}
+#list{position:absolute;left:0;right:0;top:0}
+.row{position:relative;display:flex;align-items:center;gap:14px;height:46px;padding:0 24px;border-top:1px solid #21262d;font-size:22px}
+.row svg{width:24px;height:24px;flex:none}
+.row i{position:absolute;inset:0;background:linear-gradient(90deg,rgba(61,220,132,.28),rgba(61,220,132,.06));transform-origin:left;transform:scaleX(0)}
+.row span{position:relative}
+.row em{position:relative;margin-left:auto;font-style:normal;color:#8b949e;font-size:17px}
+</style></head><body>
+<div id="card"><div id="hd"><svg viewBox="0 0 16 16" width="24" height="24" fill="#8b949e"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 1 1-1.07 1.05A2.5 2.5 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.7a2.5 2.5 0 0 1 1-.2h8Z"/></svg>
+<b>consult-with-riz-website</b><span class="chip" id="repo">repository</span>
+<div id="eq"><div id="e1">= a folder</div><div id="e2">= the files inside it</div></div></div>
+<div id="win"><div id="list"></div></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 186.60 -> 198.55. cues (local): "repository" 0.20, "Google folder" 3.20-3.84, "repository" 6.28,
+// "files" 7.54, "files" 9.12, "folder" 10.58, "Google Drive" 10.94
+window.DURATION = 11.95;
+const folder = '<svg viewBox="0 0 24 24"><path fill="#54aeff" d="M2 6a2 2 0 0 1 2-2h5.2l2 2H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg>';
+const file = '<svg viewBox="0 0 24 24"><path fill="none" stroke="#8b949e" stroke-width="1.8" d="M6 2.8h8l4.2 4.2v14.2H6z M14 2.8V7h4.2"/></svg>';
+const rows = [['f', 'app', 'last month'], ['f', 'components', '2 weeks ago'], ['f', 'lib', 'last month'],
+  ['d', 'CLAUDE.md', '2 months ago'], ['d', 'README.md', '2 months ago'], ['d', 'design.md', '2 months ago']];
+MG.$('list').innerHTML = rows.map(([k, n, w]) => `<div class="row"><i></i>${k === 'f' ? folder : file}<span>${n}</span><em>${w}</em></div>`).join('');
+const R = [...document.querySelectorAll('.row')];
+window.render = (t) => {
+  const r = MG.rise(t, 0.05, 0.38, 46), out = MG.fall(t, 11.68, 0.26);
+  Object.assign(MG.$('card').style, { opacity: r.o * out, transform: `translateY(${r.y}px)` });
+  const c = MG.backOut(MG.p(t, 0.2, 0.5));
+  Object.assign(MG.$('repo').style, { opacity: MG.p(t, 0.2, 0.3), transform: `scale(${c})` });
+  // "= a folder" on "Google folder", swaps to "= files inside it" on "files"
+  const f1 = MG.rise(t, 3.15, 0.3, 16), f1o = 1 - MG.p(t, 7.45, 7.65);
+  Object.assign(MG.$('e1').style, { opacity: f1.o * f1o, transform: `translateY(${f1.y - 20 * MG.p(t, 7.45, 7.65)}px)` });
+  const f2 = MG.rise(t, 7.55, 0.3, 16);
+  Object.assign(MG.$('e2').style, { opacity: f2.o, transform: `translateY(${f2.y}px)` });
+  // folders light up one by one, then the list scrolls down to the files and they light up
+  R.forEach((row, i) => {
+    const s = i < 3 ? 3.3 + i * 0.16 : 7.75 + (i - 3) * 0.16;
+    const k = MG.easeOut(MG.p(t, s, s + 0.32));
+    const fade = i < 3 ? 1 - 0.6 * MG.p(t, 7.2, 7.6) : 1;
+    row.querySelector('i').style.transform = `scaleX(${k})`;
+    row.querySelector('i').style.opacity = fade;
+  });
+  MG.$('list').style.transform = `translateY(${-138 * MG.easeInOut(MG.p(t, 7.1, 7.7))}px)`;
+};
+window.render(0);
+</script></body></html>

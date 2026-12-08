@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden;font-family:-apple-system,"SF Pro Text",sans-serif}
+#card{position:absolute;left:50%;top:1026px;transform:translateX(-50%);width:1000px;padding:16px 26px 18px;box-sizing:border-box;
+  background:rgba(13,17,23,.92);border:1px solid #30363d;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#head{display:flex;justify-content:space-between;align-items:baseline;color:#e6edf3;margin-bottom:10px}
+#head b{font-size:26px;font-weight:700;letter-spacing:-.3px}
+#head span{font:500 17px ui-monospace,"SF Mono",Menlo,monospace;color:#8b949e}
+#months{position:relative;height:20px;font-size:14px;color:#8b949e}
+#months div{position:absolute;top:0}
+#grid{position:relative;height:121px}
+.c{position:absolute;width:13.6px;height:13.6px;border-radius:3px;background:#161b22;outline:1px solid rgba(240,246,252,.06)}
+#cursor{position:absolute;top:-4px;width:3px;height:129px;border-radius:2px;background:#3DDC84;box-shadow:0 0 14px 3px rgba(61,220,132,.7)}
+</style></head><body>
+<div id="card"><div id="head"><b><span id="n" style="font:inherit;color:inherit">0</span> contributions in the last year</b><span>consult-with-riz</span></div>
+<div id="months"></div><div id="grid"><div id="cursor"></div></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 43.60 -> 50.17. cues (local): "2026" 0.70, "Claude Code" 2.84, "necessity" 5.46
+window.DURATION = 6.57;
+const D = {"weeks": [[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 5, 0, 0, 0, 0, 0], [0, 0, 0, 16, 26, 0, 0], [5, 2, 3, 0, 12, 0, 5], [0, 7, 17, 6, 0, 0, 0], [9, 0, 1, 0, 0, 0, 3], [0, 0, 5, 0, 0, 3, 0], [0, 0, 2, 5, 0, 0, 10], [0, 0, 1, 3, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0], [5, 0, 0, 0, 1, 0, 0], [0, 0, 0, 9, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 6, 0, 0, 0], [3, 0, 0, 0, 13, 0, 4], [0, 6, 0, 0, 4, 0, 0], [0, 0, 2, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 3, 0], [0, 0, 0, 0, 0, 0, 4], [3, 0, 0, 0, 0, 0, 6], [16, 2, 7, 0, 0, 26, 75], [10, 0, 2, 6, 5, 2, 0], [0, 24, 10, 11, 9, 8, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [16, 0, 0, 0, 0, 0, 0], [0, 6, 2, 2, 0, 0, 0], [0, 0, 0, 0, 0, 0, 4], [4, 10, 13, 0, 5, 0, 0], [8, 1, 0, 2, 0, 2, 0], [0, 0, 0, 0, 0, 1, 0], [0, 0, 3, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0], [20, 0, 8, 0, 8, 0, 0], [1, 0, 0, 0, 0, 0, 0]], "months": [[0, "Dec"], [4, "Jan"], [9, "Feb"], [13, "Mar"], [17, "Apr"], [21, "May"], [26, "Jun"], [30, "Jul"], [34, "Aug"], [39, "Sep"], [43, "Oct"], [48, "Nov"], [52, "Dec"]]};
+const P = 17.6, cells = [];
+const grid = MG.$('grid'), months = MG.$('months');
+D.months.forEach(([w, m]) => { const e = document.createElement('div'); e.textContent = m; e.style.left = (w * P) + 'px'; e.dataset.w = w; months.appendChild(e); });
+D.weeks.forEach((wk, w) => wk.forEach((v, d) => { const e = document.createElement('div'); e.className = 'c';
+  e.style.left = (w * P) + 'px'; e.style.top = (d * P) + 'px'; grid.appendChild(e); cells.push({ e, w, v }); }));
+const lvl = (v) => v === 0 ? null : v < 4 ? '#0e4429' : v < 10 ? '#006d32' : v < 20 ? '#26a641' : '#39d353';
+// reveal time per week: the empty months sweep by fast, 2026 builds with the words
+const at = (w) => w < 15 ? MG.lerp(0.70, 1.45, w / 15) : MG.lerp(1.45, 5.35, (w - 15) / 37);
+window.render = (t) => {
+  const r = MG.rise(t, 0, 0.35, 46), out = MG.fall(t, 6.3, 0.25);
+  const card = MG.$('card'); card.style.opacity = r.o * out; card.style.transform = `translateX(-50%) translateY(${r.y}px)`;
+  let total = 0;
+  for (const c of cells) {
+    const k = MG.p(t, at(c.w), at(c.w) + 0.18), col = lvl(c.v);
+    if (col && k > 0) { c.e.style.background = col; c.e.style.transform = `scale(${MG.lerp(0.3, 1, MG.backOut(k))})`; total += c.v * (k >= 1 ? 1 : 0); }
+    else { c.e.style.background = '#161b22'; c.e.style.transform = 'scale(1)'; }
+  }
+  MG.$('n').textContent = total;
+  // the sweep cursor rides the reveal edge, then fades
+  let w = 0; while (w < 53 && at(w) <= t) w++;
+  const cur = MG.$('cursor'); cur.style.left = (Math.min(w, 52) * P + 4) + 'px';
+  cur.style.opacity = (t > 0.6 && t < 5.5) ? 1 : MG.clamp(1 - (t - 5.5) / 0.3) * (t >= 0.6 ? 1 : 0);
+  months.querySelectorAll('div').forEach((m) => { const g = +m.dataset.w >= 15 && t >= at(+m.dataset.w); m.style.color = g ? '#3DDC84' : '#8b949e'; });
+};
+window.render(0);
+</script></body></html>

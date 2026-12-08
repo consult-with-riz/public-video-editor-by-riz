@@ -1,0 +1,14 @@
+# Python 3.12, macOS (captions use Apple's Vision OCR). Also needs ffmpeg on PATH (brew install ffmpeg).
+numpy
+opencv-python-headless
+librosa
+pillow
+ocrmac
+faster-whisper==1.2.1
+# PyAV 19 dropped an argument faster-whisper 1.2.1 still passes: every transcription crashes on it
+av>=11,<19
+
+# engine/analyzer/sounds.py: the AudioSet sound classifier (music / laughter / room) runs on onnxruntime; the model
+# (~90 MB) is fetched into the Hugging Face cache on first use. Both come with faster-whisper; listed explicitly.
+onnxruntime
+huggingface_hub

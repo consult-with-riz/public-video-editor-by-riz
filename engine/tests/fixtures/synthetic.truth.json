@@ -1,0 +1,25 @@
+{
+ "cuts": [
+  2.0,
+  3.5,
+  5.0,
+  6.0,
+  8.0
+ ],
+ "cut_types": [
+  "punch-in",
+  "new-shot",
+  "jump-cut",
+  "new-shot",
+  "new-shot"
+ ],
+ "pan_shot_index": 4,
+ "caption_band": "lower",
+ "caption_case": "ALL CAPS",
+ "caption_words": 2,
+ "highlight_colour_near": "#FFD400",
+ "title_card": "POV: YOU HATE EDITING",
+ "tempo_bpm": 120,
+ "cuts_on_beat": true,
+ "spoken_words": "editing reels by hand takes forever so I taught Claude to cut them for me in two minutes flat"
+}

@@ -1,0 +1,333 @@
+{
+ "subcategory": "tutorial/screen-demo",
+ "platform": "linkedin",
+ "basis": "all 3 references, adapted by the LinkedIn profile",
+ "feel": "Energetic, not frantic. Same structure as Instagram with the edges filed off: steady cutting, alternating punch-ins, pop-ups that inform, soft sound design, a music bed you can hear. Credible, never sleepy.",
+ "format": {
+  "default": {
+   "width": 1080,
+   "height": 1350,
+   "aspect": "4:5"
+  },
+  "allowed": [
+   "4:5",
+   "1:1",
+   "9:16"
+  ],
+  "length_s": {
+   "min": 30,
+   "sweet": [
+    45,
+    90
+   ],
+   "max": 150
+  },
+  "note": "4:5 fills the feed on mobile without being cropped in the preview. Verify current LinkedIn video specs before shipping."
+ },
+ "safe_zone_px": {
+  "top": 60,
+  "bottom": 120,
+  "left": 60,
+  "right": 60,
+  "note": "LinkedIn overlays little on feed video, but the player controls and captions bar sit at the bottom."
+ },
+ "targets": {
+  "intensity_score": {
+   "target": 60,
+   "min": 35,
+   "max": 60,
+   "from": "platform",
+   "references_agree": false,
+   "why": "Moderate: lively, not frantic."
+  },
+  "intensity_band": {
+   "target": "flashy",
+   "from": "references",
+   "references_agree": true
+  },
+  "duration_s": {
+   "target": 53.46,
+   "min": 10.28,
+   "max": 54.17,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_count": {
+   "target": 16.0,
+   "min": 15.0,
+   "max": 25.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_median_s": {
+   "target": 1.956,
+   "min": 1.4,
+   "max": 3.24,
+   "from": "platform",
+   "references_agree": false,
+   "why": "A touch longer than Instagram so sentences land."
+  },
+  "shot_mean_s": {
+   "target": 2.568,
+   "min": 1.6,
+   "max": 4.332,
+   "from": "platform",
+   "references_agree": false
+  },
+  "cuts_per_10s": {
+   "target": 3.817,
+   "min": 2.193,
+   "max": 4.5,
+   "from": "platform",
+   "references_agree": false,
+   "why": "Keep the energy; cut a little less than Instagram."
+  },
+  "first_cut_at_s": {
+   "target": 0.767,
+   "min": 0.033,
+   "max": 3.967,
+   "from": "references",
+   "references_agree": false
+  },
+  "cuts_in_first_3s": {
+   "target": 3.0,
+   "min": 0.0,
+   "max": 6.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "first_word_at_s": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "jump_cut_share": {
+   "target": 0.33,
+   "min": 0.0,
+   "max": 0.33,
+   "from": "references",
+   "references_agree": false
+  },
+  "punch_in_share": {
+   "target": 0.3,
+   "min": 0.3,
+   "max": 0.4,
+   "from": "platform",
+   "references_agree": false,
+   "why": "Alternate framings so a walking shot never sits still."
+  },
+  "new_shot_share": {
+   "target": 0.46,
+   "min": 0.27,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "static_shot_share": {
+   "target": 0.75,
+   "min": 0.68,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "handheld_shot_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "moving_shot_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.08,
+   "from": "references",
+   "references_agree": true
+  },
+  "audio_verdict": {
+   "target": "voice + room sound",
+   "from": "references",
+   "references_agree": true
+  },
+  "speech_coverage": {
+   "target": 0.83,
+   "min": 0.0,
+   "max": 0.88,
+   "from": "references",
+   "references_agree": false
+  },
+  "words_per_minute": {
+   "target": 172.0,
+   "min": 0.0,
+   "max": 228.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "pauses_over_0_4s": {
+   "target": 1.0,
+   "min": 0.0,
+   "max": 10.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "tempo_bpm": {
+   "target": 172.3,
+   "min": 172.3,
+   "max": 172.3,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_share": {
+   "target": 0.47,
+   "min": 0.47,
+   "max": 0.47,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_lift": {
+   "target": 0.84,
+   "min": 0.84,
+   "max": 0.84,
+   "from": "references",
+   "references_agree": true
+  },
+  "sound_hit_on_cut_share": {
+   "target": 0.33,
+   "min": 0.07,
+   "max": 0.4,
+   "from": "platform",
+   "references_agree": false,
+   "why": "Soft whooshes on section changes, not on every cut."
+  },
+  "loudness_lufs": {
+   "target": -16,
+   "from": "platform"
+  },
+  "caption_on_screen_share": {
+   "target": 0.92,
+   "min": 0.59,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_words_median": {
+   "target": 6,
+   "min": 3.0,
+   "max": 6,
+   "from": "platform",
+   "references_agree": false
+  },
+  "caption_duration_median_s": {
+   "target": 0.8,
+   "min": 0.8,
+   "max": 1.4,
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_band": {
+   "target": "lower",
+   "from": "platform"
+  },
+  "caption_case": {
+   "target": "Sentence case",
+   "from": "platform"
+  },
+  "caption_line_height_px": {
+   "target": 48.0,
+   "min": 42.0,
+   "max": 57.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_highlight_colour": {
+   "target": "#a040e0",
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_highlight_word_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.15,
+   "from": "platform",
+   "references_agree": false,
+   "why": "Key words may stand out."
+  },
+  "captions_follow_speech": {
+   "target": 0.445,
+   "min": 0.25,
+   "max": 0.64,
+   "from": "references",
+   "references_agree": false
+  },
+  "has_title_card": {
+   "target": "no",
+   "from": "references",
+   "references_agree": true
+  },
+  "brightness": {
+   "target": 74.9,
+   "min": 45.9,
+   "max": 137.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "contrast": {
+   "target": 50.2,
+   "min": 45.1,
+   "max": 70.2,
+   "from": "references",
+   "references_agree": true
+  },
+  "saturation": {
+   "target": 84.3,
+   "min": 33.9,
+   "max": 105.8,
+   "from": "references",
+   "references_agree": false
+  },
+  "warmth": {
+   "target": -3.7,
+   "min": -62.0,
+   "max": 7.5,
+   "from": "references",
+   "references_agree": false
+  },
+  "shadows_p5": {
+   "target": 11.4,
+   "min": 0.0,
+   "max": 62.5,
+   "from": "references",
+   "references_agree": false
+  },
+  "audio": {
+   "target": "Voice first, music bed clearly audible (about 14 dB under the voice), soft pops and whooshes on pop-ups and section changes.",
+   "from": "platform"
+  },
+  "transitions": {
+   "target": "Hard cuts with alternating punch-ins; zoom or whip transitions between sections only.",
+   "from": "platform"
+  },
+  "punch_in_zoom_max": {
+   "target": 1.15,
+   "from": "platform"
+  }
+ },
+ "rules": [
+  "Same structure and hook as Instagram, without the cold-open montage.",
+  "Alternate framings (punch-ins) so the shot keeps moving.",
+  "Pop-ups that inform: name tags, stat cards, a few emoji on genuine reactions.",
+  "Music bed audible under the voice; soft sound effects on pop-ups and section changes.",
+  "Captions: sentence case, short phrases, key words may stand out."
+ ],
+ "banned": [
+  "glitch or shake effects",
+  "meme inserts",
+  "cold-open montage",
+  "speed ramps",
+  "heavy LUTs or film grain",
+  "zoom punches above 1.15x"
+ ],
+ "platform_status": "Recalibrated 30 Oct 2026 from Riz's feedback on the first render ('LinkedIn is too calm'). The first profile capped everything at 'clean'; Riz wants energy on LinkedIn too, a notch below Instagram."
+}

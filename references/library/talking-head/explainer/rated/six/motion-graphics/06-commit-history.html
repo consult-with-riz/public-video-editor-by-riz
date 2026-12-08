@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden;font-family:-apple-system,"SF Pro Text",sans-serif}
+#card{position:absolute;left:40px;top:1026px;width:1000px;height:204px;box-sizing:border-box;padding:14px 24px 0;border-radius:14px;
+  background:rgba(13,17,23,.93);border:1px solid #30363d;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#e6edf3;overflow:hidden}
+#hd{display:flex;align-items:center;gap:12px;height:40px;font-size:22px}
+#hd b{font-weight:700}
+#hd span{margin-left:auto;font:600 17px ui-monospace,"SF Mono",Menlo,monospace;color:#3DDC84}
+#win{position:relative;height:146px;overflow:hidden;margin:0 -24px;
+  -webkit-mask-image:linear-gradient(180deg,#000 70%,transparent)}
+#list{position:absolute;left:0;right:0;top:0}
+.row{display:flex;align-items:center;gap:14px;height:48px;padding:0 24px;border-top:1px solid #21262d}
+.row .ck{color:#3fb950;font-size:20px;font-weight:700}
+.row .m{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.row .w{font-size:15px;color:#8b949e;white-space:nowrap}
+</style></head><body>
+<div id="card"><div id="hd"><svg viewBox="0 0 16 16" width="22" height="22" fill="#8b949e"><path d="M11.93 8.5a4 4 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4 4 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></svg>
+<b>consult-with-riz-website</b><span id="n">46 commits</span></div>
+<div id="win"><div id="list"></div></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 218.90 -> 223.07: "And now I have my entire website code living on GitHub"
+window.DURATION = 4.17;
+// real commit messages from the repo's history
+const C = [['README: detailed page table (status, visibility, Google, sitemap)', 'Oct 25'],
+  ['Support the channel: link-only tip page for YouTube viewers', 'Oct 25'],
+  ['README: revert row and tag for Ops Health Check v2', 'Oct 22'],
+  ['Ops Health Check v2: nine questions, score tiers, ten-second reveal', 'Oct 22'],
+  ['README: Ops Roadmap pages, revert row, tag and where to edit', 'Oct 22'],
+  ['Ops Health Check and Ops Roadmap: free lead magnet, linked in the footer', 'Oct 22']];
+MG.$('list').innerHTML = C.map(([m, d]) => `<div class="row"><span class="ck">✓</span><span class="m">${m}</span><span class="w">consult-with-riz and claude · ${d}</span></div>`).join('');
+window.render = (t) => {
+  const r = MG.rise(t, 0.0, 0.36, 46), out = MG.fall(t, 3.9, 0.26);
+  Object.assign(MG.$('card').style, { opacity: r.o * out, transform: `translateY(${r.y}px)` });
+  // the history scrolls steadily, easing in and settling: the code has a past
+  MG.$('list').style.transform = `translateY(${-48 * 5.5 * MG.easeInOut(MG.p(t, 0.35, 3.8))}px)`;
+};
+window.render(0);
+</script></body></html>

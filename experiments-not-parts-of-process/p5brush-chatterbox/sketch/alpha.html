@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0"><script src="brush.js"></script><script>
+const W=540,H=540;const c=brush.createCanvas(W,H,{pixelDensity:1});brush.scaleBrushes(5);
+brush.seed(3);brush.noiseSeed(3);brush.clear();brush.push();brush.translate(-W/2,-H/2);
+brush.set('2B','#2b2622',2.5);brush.line(60,80,480,120);
+brush.noStroke();brush.fill('#3d7a4f',160);brush.circle(270,300,140);
+brush.set('marker','#c23b2a',2);brush.line(80,480,460,420);
+brush.pop();brush.render();window.snap=()=>c.toDataURL('image/png');window.ready=true;</script></body></html>

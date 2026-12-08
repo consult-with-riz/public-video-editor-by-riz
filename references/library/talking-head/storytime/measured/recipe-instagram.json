@@ -1,0 +1,338 @@
+{
+ "subcategory": "talking-head/storytime",
+ "platform": "instagram",
+ "basis": "4 references tagged instagram; Riz's own reels (01) set the target wherever measured",
+ "feel": "As energetic as the references. The subcategory's fingerprint is followed as measured.",
+ "format": {
+  "default": {
+   "width": 1080,
+   "height": 1920,
+   "aspect": "9:16"
+  },
+  "allowed": [
+   "9:16"
+  ],
+  "length_s": {
+   "min": 15,
+   "sweet": [
+    20,
+    60
+   ],
+   "max": 90
+  }
+ },
+ "safe_zone_px": {
+  "top": 250,
+  "bottom": 440,
+  "left": 60,
+  "right": 120,
+  "note": "Keep captions, faces and key graphics out of these margins: Instagram's header, caption, audio row and buttons sit there."
+ },
+ "targets": {
+  "intensity_score": {
+   "target": 54.0,
+   "from": "riz",
+   "references_target": 39.0,
+   "references_agree": false,
+   "min": 10.0,
+   "max": 75.0
+  },
+  "intensity_band": {
+   "target": "moderate",
+   "from": "riz",
+   "references_target": "flashy",
+   "references_agree": false
+  },
+  "duration_s": {
+   "target": 65.13,
+   "from": "riz",
+   "references_target": 53.955,
+   "references_agree": true,
+   "min": 24.47,
+   "max": 108.2
+  },
+  "shot_count": {
+   "target": 29.0,
+   "from": "riz",
+   "references_target": 13.5,
+   "references_agree": true,
+   "min": 1.0,
+   "max": 78.0
+  },
+  "shot_median_s": {
+   "target": 1.8,
+   "from": "riz",
+   "references_target": 8.175,
+   "references_agree": false,
+   "min": 1.23,
+   "max": 24.47
+  },
+  "shot_mean_s": {
+   "target": 2.25,
+   "from": "riz",
+   "references_target": 8.66,
+   "references_agree": false,
+   "min": 1.39,
+   "max": 24.47
+  },
+  "cuts_per_10s": {
+   "target": 4.3,
+   "from": "riz",
+   "references_target": 2.6,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 7.12
+  },
+  "first_cut_at_s": {
+   "target": 0.967,
+   "from": "riz",
+   "references_target": 2.2,
+   "references_agree": false,
+   "min": 0.967,
+   "max": 24.233
+  },
+  "cuts_in_first_3s": {
+   "target": 2.0,
+   "from": "riz",
+   "references_target": 1.0,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 3.0
+  },
+  "first_word_at_s": {
+   "target": 1.04,
+   "from": "riz",
+   "references_target": 0.0,
+   "references_agree": true,
+   "min": 0.0,
+   "max": 1.04
+  },
+  "jump_cut_share": {
+   "target": 0.18,
+   "from": "riz",
+   "references_target": 0.505,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 1.0
+  },
+  "punch_in_share": {
+   "target": 0.28,
+   "from": "riz",
+   "references_target": 0.145,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 0.54
+  },
+  "new_shot_share": {
+   "target": 0.54,
+   "from": "riz",
+   "references_target": 0.0,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 0.54
+  },
+  "static_shot_share": {
+   "target": 0.86,
+   "from": "riz",
+   "references_target": 0.95,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 1.0
+  },
+  "handheld_shot_share": {
+   "target": 0.0,
+   "from": "riz",
+   "references_target": 0.0,
+   "references_agree": true,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "moving_shot_share": {
+   "target": 0.14,
+   "from": "riz",
+   "references_target": 0.04,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 1.0
+  },
+  "audio_verdict": {
+   "target": "voice + room sound",
+   "from": "riz",
+   "references_target": "voice + music bed",
+   "references_agree": true
+  },
+  "speech_coverage": {
+   "target": 0.71,
+   "from": "riz",
+   "references_target": 0.82,
+   "references_agree": false,
+   "min": 0.35,
+   "max": 0.92
+  },
+  "words_per_minute": {
+   "target": 149.0,
+   "from": "riz",
+   "references_target": 251.0,
+   "references_agree": true,
+   "min": 122.0,
+   "max": 270.0
+  },
+  "pauses_over_0_4s": {
+   "target": 20.0,
+   "from": "riz",
+   "references_target": 5.5,
+   "references_agree": true,
+   "min": 0.0,
+   "max": 20.0
+  },
+  "tempo_bpm": {
+   "target": 123.0,
+   "min": 117.5,
+   "max": 152.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_share": {
+   "target": 0.675,
+   "min": 0.64,
+   "max": 0.71,
+   "from": "references",
+   "references_agree": true
+  },
+  "cuts_on_beat_lift": {
+   "target": 0.88,
+   "min": 0.88,
+   "max": 0.88,
+   "from": "references",
+   "references_agree": true
+  },
+  "sound_hit_on_cut_share": {
+   "target": 0.25,
+   "from": "riz",
+   "references_target": 0.32,
+   "references_agree": false,
+   "min": 0.0,
+   "max": 0.64
+  },
+  "loudness_lufs": {
+   "target": -11.4,
+   "from": "riz",
+   "references_target": -14.4,
+   "references_agree": true,
+   "min": -15.2,
+   "max": -11.4
+  },
+  "caption_on_screen_share": {
+   "target": 0.9,
+   "from": "riz",
+   "references_target": 0.885,
+   "references_agree": true,
+   "min": 0.54,
+   "max": 0.96
+  },
+  "caption_words_median": {
+   "target": 1.0,
+   "from": "riz",
+   "references_target": 5.25,
+   "references_agree": true,
+   "min": 1.0,
+   "max": 6.0
+  },
+  "caption_duration_median_s": {
+   "target": 0.4,
+   "from": "riz",
+   "references_target": 0.9,
+   "references_agree": false,
+   "min": 0.4,
+   "max": 1.2
+  },
+  "caption_band": {
+   "target": "bottom",
+   "from": "riz",
+   "references_target": "middle",
+   "references_agree": false
+  },
+  "caption_case": {
+   "target": "lowercase",
+   "from": "riz",
+   "references_target": "lowercase",
+   "references_agree": true
+  },
+  "caption_line_height_px": {
+   "target": 90.0,
+   "from": "riz",
+   "references_target": 49.5,
+   "references_agree": true,
+   "min": 39.0,
+   "max": 90.0
+  },
+  "caption_highlight_word_share": {
+   "target": 0.0,
+   "from": "riz",
+   "references_target": 0.0,
+   "references_agree": true,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "captions_follow_speech": {
+   "target": 0.49,
+   "from": "riz",
+   "references_target": 0.95,
+   "references_agree": true,
+   "min": 0.49,
+   "max": 0.96
+  },
+  "has_title_card": {
+   "target": "no",
+   "from": "riz",
+   "references_target": "no",
+   "references_agree": true
+  },
+  "brightness": {
+   "target": 87.3,
+   "from": "riz",
+   "references_target": 107.85,
+   "references_agree": true,
+   "min": 76.9,
+   "max": 127.9
+  },
+  "contrast": {
+   "target": 54.9,
+   "from": "riz",
+   "references_target": 50.35,
+   "references_agree": true,
+   "min": 46.0,
+   "max": 57.9
+  },
+  "saturation": {
+   "target": 51.6,
+   "from": "riz",
+   "references_target": 92.5,
+   "references_agree": false,
+   "min": 49.5,
+   "max": 133.1
+  },
+  "warmth": {
+   "target": 15.3,
+   "from": "riz",
+   "references_target": -2.8,
+   "references_agree": false,
+   "min": -48.0,
+   "max": 37.5
+  },
+  "shadows_p5": {
+   "target": 15.8,
+   "from": "riz",
+   "references_target": 19.25,
+   "references_agree": false,
+   "min": 13.2,
+   "max": 32.3
+  }
+ },
+ "rules": [
+  "Follow the subcategory fingerprint: pacing, captions, sound and colour as the references do them.",
+  "Captions always on; most people watch muted at first."
+ ],
+ "banned": [],
+ "platform_status": "Format values are working defaults; check them against a phone before relying on them."
+}

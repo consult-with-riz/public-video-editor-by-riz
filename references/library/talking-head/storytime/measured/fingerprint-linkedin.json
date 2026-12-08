@@ -1,0 +1,433 @@
+{
+ "subcategory": "talking-head/storytime",
+ "platform": "linkedin",
+ "reels": [
+  "02",
+  "03"
+ ],
+ "measures": {
+  "intensity_score": {
+   "kind": "number",
+   "median": 10.5,
+   "min": 10.0,
+   "max": 11.0,
+   "agree": true,
+   "values": {
+    "02": 11,
+    "03": 10
+   }
+  },
+  "intensity_band": {
+   "kind": "category",
+   "typical": "clean",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "02": "clean",
+    "03": "clean"
+   }
+  },
+  "duration_s": {
+   "kind": "number",
+   "median": 42.82,
+   "min": 24.47,
+   "max": 61.17,
+   "agree": true,
+   "values": {
+    "02": 24.47,
+    "03": 61.17
+   }
+  },
+  "shot_count": {
+   "kind": "number",
+   "median": 2.5,
+   "min": 1.0,
+   "max": 4.0,
+   "agree": true,
+   "values": {
+    "02": 1,
+    "03": 4
+   }
+  },
+  "shot_median_s": {
+   "kind": "number",
+   "median": 19.66,
+   "min": 14.85,
+   "max": 24.47,
+   "agree": true,
+   "values": {
+    "02": 24.47,
+    "03": 14.85
+   }
+  },
+  "shot_mean_s": {
+   "kind": "number",
+   "median": 19.88,
+   "min": 15.29,
+   "max": 24.47,
+   "agree": true,
+   "values": {
+    "02": 24.47,
+    "03": 15.29
+   }
+  },
+  "cuts_per_10s": {
+   "kind": "number",
+   "median": 0.245,
+   "min": 0.0,
+   "max": 0.49,
+   "agree": false,
+   "values": {
+    "02": 0.0,
+    "03": 0.49
+   }
+  },
+  "first_cut_at_s": {
+   "kind": "number",
+   "median": 24.233,
+   "min": 24.233,
+   "max": 24.233,
+   "agree": true,
+   "values": {
+    "02": null,
+    "03": 24.233
+   }
+  },
+  "cuts_in_first_3s": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0,
+    "03": 0
+   }
+  },
+  "first_word_at_s": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0.0,
+    "03": 0.0
+   }
+  },
+  "jump_cut_share": {
+   "kind": "number",
+   "median": 0.5,
+   "min": 0.0,
+   "max": 1.0,
+   "agree": false,
+   "values": {
+    "02": 0.0,
+    "03": 1.0
+   }
+  },
+  "punch_in_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0.0,
+    "03": 0.0
+   }
+  },
+  "new_shot_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0.0,
+    "03": 0.0
+   }
+  },
+  "static_shot_share": {
+   "kind": "number",
+   "median": 0.5,
+   "min": 0.0,
+   "max": 1.0,
+   "agree": false,
+   "values": {
+    "02": 0,
+    "03": 1.0
+   }
+  },
+  "handheld_shot_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0,
+    "03": 0
+   }
+  },
+  "moving_shot_share": {
+   "kind": "number",
+   "median": 0.5,
+   "min": 0.0,
+   "max": 1.0,
+   "agree": false,
+   "values": {
+    "02": 1.0,
+    "03": 0
+   }
+  },
+  "audio_verdict": {
+   "kind": "category",
+   "typical": "voice + music bed",
+   "agreement": 0.5,
+   "agree": false,
+   "values": {
+    "02": "voice + music bed",
+    "03": "voice + room sound"
+   }
+  },
+  "speech_coverage": {
+   "kind": "number",
+   "median": 0.61,
+   "min": 0.35,
+   "max": 0.87,
+   "agree": false,
+   "values": {
+    "02": 0.87,
+    "03": 0.35
+   }
+  },
+  "words_per_minute": {
+   "kind": "number",
+   "median": 196.0,
+   "min": 122.0,
+   "max": 270.0,
+   "agree": false,
+   "values": {
+    "02": 270,
+    "03": 122
+   }
+  },
+  "pauses_over_0_4s": {
+   "kind": "number",
+   "median": 8.0,
+   "min": 3.0,
+   "max": 13.0,
+   "agree": true,
+   "values": {
+    "02": 3,
+    "03": 13
+   }
+  },
+  "tempo_bpm": {
+   "kind": "number",
+   "median": 117.5,
+   "min": 117.5,
+   "max": 117.5,
+   "agree": true,
+   "values": {
+    "02": 117.5,
+    "03": null
+   }
+  },
+  "cuts_on_beat_share": {
+   "values": {
+    "02": null,
+    "03": null
+   },
+   "kind": "empty"
+  },
+  "cuts_on_beat_lift": {
+   "values": {
+    "02": null,
+    "03": null
+   },
+   "kind": "empty"
+  },
+  "sound_hit_on_cut_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": null,
+    "03": 0.0
+   }
+  },
+  "loudness_lufs": {
+   "kind": "number",
+   "median": -14.75,
+   "min": -15.2,
+   "max": -14.3,
+   "agree": true,
+   "values": {
+    "02": -14.3,
+    "03": -15.2
+   }
+  },
+  "caption_on_screen_share": {
+   "kind": "number",
+   "median": 0.735,
+   "min": 0.54,
+   "max": 0.93,
+   "agree": true,
+   "values": {
+    "02": 0.93,
+    "03": 0.54
+   }
+  },
+  "caption_words_median": {
+   "kind": "number",
+   "median": 5.25,
+   "min": 4.5,
+   "max": 6.0,
+   "agree": true,
+   "values": {
+    "02": 6.0,
+    "03": 4.5
+   }
+  },
+  "caption_duration_median_s": {
+   "kind": "number",
+   "median": 1.2,
+   "min": 1.2,
+   "max": 1.2,
+   "agree": true,
+   "values": {
+    "02": 1.2,
+    "03": 1.2
+   }
+  },
+  "caption_band": {
+   "kind": "category",
+   "typical": "bottom",
+   "agreement": 0.5,
+   "agree": false,
+   "values": {
+    "02": "bottom",
+    "03": "top"
+   }
+  },
+  "caption_case": {
+   "kind": "category",
+   "typical": "lowercase",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "02": "lowercase",
+    "03": "lowercase"
+   }
+  },
+  "caption_line_height_px": {
+   "kind": "number",
+   "median": 43.5,
+   "min": 39.0,
+   "max": 48.0,
+   "agree": true,
+   "values": {
+    "02": 48,
+    "03": 39
+   }
+  },
+  "caption_highlight_colour": {
+   "values": {
+    "02": null,
+    "03": null
+   },
+   "kind": "empty"
+  },
+  "caption_highlight_word_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "02": 0.0,
+    "03": 0.0
+   }
+  },
+  "captions_follow_speech": {
+   "kind": "number",
+   "median": 0.95,
+   "min": 0.94,
+   "max": 0.96,
+   "agree": true,
+   "values": {
+    "02": 0.96,
+    "03": 0.94
+   }
+  },
+  "has_title_card": {
+   "kind": "category",
+   "typical": "no",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "02": false,
+    "03": false
+   }
+  },
+  "brightness": {
+   "kind": "number",
+   "median": 107.85,
+   "min": 98.5,
+   "max": 117.2,
+   "agree": true,
+   "values": {
+    "02": 117.2,
+    "03": 98.5
+   }
+  },
+  "contrast": {
+   "kind": "number",
+   "median": 51.95,
+   "min": 46.0,
+   "max": 57.9,
+   "agree": true,
+   "values": {
+    "02": 46.0,
+    "03": 57.9
+   }
+  },
+  "saturation": {
+   "kind": "number",
+   "median": 64.25,
+   "min": 49.5,
+   "max": 79.0,
+   "agree": true,
+   "values": {
+    "02": 79.0,
+    "03": 49.5
+   }
+  },
+  "warmth": {
+   "kind": "number",
+   "median": 26.9,
+   "min": 16.3,
+   "max": 37.5,
+   "agree": false,
+   "values": {
+    "02": 37.5,
+    "03": 16.3
+   }
+  },
+  "shadows_p5": {
+   "kind": "number",
+   "median": 19.25,
+   "min": 18.7,
+   "max": 19.8,
+   "agree": true,
+   "values": {
+    "02": 18.7,
+    "03": 19.8
+   }
+  }
+ }
+}

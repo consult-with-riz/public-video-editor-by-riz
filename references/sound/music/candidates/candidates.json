@@ -1,0 +1,955 @@
+[
+ {
+  "id": 104,
+  "file": "references/sound/music/candidates/mk-104.mp3",
+  "title": "These Nights",
+  "author": "Ahjay Stelino",
+  "tags": [
+   "Bass",
+   "Chillout",
+   "Cinematic",
+   "Downtempo",
+   "Drums",
+   "Lifestyle",
+   "Reflective",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout",
+   "downtempo"
+  ],
+  "bpm": 64.6,
+  "duration_s": 100.6,
+  "brightness_hz": 1530,
+  "onsets_per_s": 2.01,
+  "preview_start_s": 29.5,
+  "source": "https://mixkit.co (track 104)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1040,
+  "file": "references/sound/music/candidates/mk-1040.mp3",
+  "title": "Scripted Life",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Documentary",
+   "Drums",
+   "Motivational",
+   "Reflective",
+   "Warm"
+  ],
+  "genres": [
+   "indie-pop"
+  ],
+  "bpm": 95.7,
+  "duration_s": 114.4,
+  "brightness_hz": 1943,
+  "onsets_per_s": 2.25,
+  "preview_start_s": 34.9,
+  "source": "https://mixkit.co (track 1040)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1075,
+  "file": "references/sound/music/candidates/mk-1075.mp3",
+  "title": "Shahada",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Arabic",
+   "Bass",
+   "City",
+   "Drums",
+   "Futuristic",
+   "Quirky"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 99.4,
+  "duration_s": 144.5,
+  "brightness_hz": 2117,
+  "onsets_per_s": 5.63,
+  "preview_start_s": 66.5,
+  "source": "https://mixkit.co (track 1075)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1098,
+  "file": "references/sound/music/candidates/mk-1098.mp3",
+  "title": "Golem Dance",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Drums",
+   "EDM",
+   "Fashion",
+   "Futuristic",
+   "Mechanical",
+   "Motivational"
+  ],
+  "genres": [
+   "house"
+  ],
+  "bpm": 123.0,
+  "duration_s": 136.7,
+  "brightness_hz": 2657,
+  "onsets_per_s": 4.04,
+  "preview_start_s": 3.8,
+  "source": "https://mixkit.co (track 1098)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 111,
+  "file": "references/sound/music/candidates/mk-111.mp3",
+  "title": "Down the River",
+  "author": "Alejandro Maga\u00f1a (A. M.)",
+  "tags": [
+   "Atmospheric",
+   "Bass",
+   "Chillout",
+   "Drums",
+   "Electronica",
+   "Relaxation",
+   "Relaxed",
+   "Technology"
+  ],
+  "genres": [
+   "chillout",
+   "electronica"
+  ],
+  "bpm": 80.7,
+  "duration_s": 133.4,
+  "brightness_hz": 2744,
+  "onsets_per_s": 4.86,
+  "preview_start_s": 66.5,
+  "source": "https://mixkit.co (track 111)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1168,
+  "file": "references/sound/music/candidates/mk-1168.mp3",
+  "title": "Coffee or Tea",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Electronic",
+   "Futuristic",
+   "Industry",
+   "Positive",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 103.4,
+  "duration_s": 124.8,
+  "brightness_hz": 1157,
+  "onsets_per_s": 5.91,
+  "preview_start_s": 27.6,
+  "source": "https://mixkit.co (track 1168)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1170,
+  "file": "references/sound/music/candidates/mk-1170.mp3",
+  "title": "Crumpled Letters",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Futuristic",
+   "Industry",
+   "Insistent",
+   "Rhythmic Underscore",
+   "Technology"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 112.3,
+  "duration_s": 115.9,
+  "brightness_hz": 1530,
+  "onsets_per_s": 5.4,
+  "preview_start_s": 25.4,
+  "source": "https://mixkit.co (track 1170)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 121,
+  "file": "references/sound/music/candidates/mk-121.mp3",
+  "title": "Slow Dive",
+  "author": "Alejandro Maga\u00f1a (A. M.)",
+  "tags": [
+   "Atmospheric",
+   "Bass",
+   "Drums",
+   "Futuristic",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 83.4,
+  "duration_s": 95.3,
+  "brightness_hz": 2284,
+  "onsets_per_s": 5.07,
+  "preview_start_s": 1.8,
+  "source": "https://mixkit.co (track 121)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 1210,
+  "file": "references/sound/music/candidates/mk-1210.mp3",
+  "title": "Can't Get You Off My Mind",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "City",
+   "Drums",
+   "EDM",
+   "Fashion",
+   "Positive",
+   "Relaxed"
+  ],
+  "genres": [
+   "future-bass"
+  ],
+  "bpm": 152.0,
+  "duration_s": 90.6,
+  "brightness_hz": 3231,
+  "onsets_per_s": 3.68,
+  "preview_start_s": 52.6,
+  "source": "https://mixkit.co (track 1210)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 131,
+  "file": "references/sound/music/candidates/mk-131.mp3",
+  "title": "Sun in Your Eyes",
+  "author": "Alejandro Maga\u00f1a (A. M.)",
+  "tags": [
+   "Atmospheric",
+   "Bass",
+   "Confident",
+   "Drums",
+   "Fashion",
+   "Synthwave",
+   "Technology"
+  ],
+  "genres": [
+   "electropop"
+  ],
+  "bpm": 99.4,
+  "duration_s": 105.7,
+  "brightness_hz": 2147,
+  "onsets_per_s": 3.21,
+  "preview_start_s": 8.0,
+  "source": "https://mixkit.co (track 131)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 132,
+  "file": "references/sound/music/candidates/mk-132.mp3",
+  "title": "Hazy After Hours",
+  "author": "Alejandro Maga\u00f1a (A. M.)",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Fashion",
+   "Relaxed",
+   "Sexy",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 123.0,
+  "duration_s": 127.2,
+  "brightness_hz": 1334,
+  "onsets_per_s": 5.67,
+  "preview_start_s": 50.6,
+  "source": "https://mixkit.co (track 132)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 175,
+  "file": "references/sound/music/candidates/mk-175.mp3",
+  "title": "Digital Clouds",
+  "author": "Alejandro Maga\u00f1a (A. M.)",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Electronic",
+   "Futuristic",
+   "Industry",
+   "Positive",
+   "Technology"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 129.2,
+  "duration_s": 101.0,
+  "brightness_hz": 2478,
+  "onsets_per_s": 4.88,
+  "preview_start_s": 29.9,
+  "source": "https://mixkit.co (track 175)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 261,
+  "file": "references/sound/music/candidates/mk-261.mp3",
+  "title": "Nav Type 3",
+  "author": "Arulo",
+  "tags": [
+   "Bass",
+   "Calm",
+   "City",
+   "Drums",
+   "Hip Hop",
+   "Relaxation",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 107.7,
+  "duration_s": 119.3,
+  "brightness_hz": 836,
+  "onsets_per_s": 2.28,
+  "preview_start_s": 12.1,
+  "source": "https://mixkit.co (track 261)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 422,
+  "file": "references/sound/music/candidates/mk-422.mp3",
+  "title": "Boulevard",
+  "author": "Arulo",
+  "tags": [
+   "Bass",
+   "City",
+   "Drums",
+   "Hip Hop",
+   "Melodic",
+   "Quirky",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 89.1,
+  "duration_s": 96.3,
+  "brightness_hz": 1565,
+  "onsets_per_s": 3.64,
+  "preview_start_s": 24.9,
+  "source": "https://mixkit.co (track 422)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 430,
+  "file": "references/sound/music/candidates/mk-430.mp3",
+  "title": "Take it Easy",
+  "author": "Arulo",
+  "tags": [
+   "Chillout",
+   "City",
+   "Drums",
+   "Electric Guitar",
+   "Electronica",
+   "Fashion",
+   "Relaxed",
+   "Sensual"
+  ],
+  "genres": [
+   "chillout",
+   "electronica"
+  ],
+  "bpm": 198.8,
+  "duration_s": 97.3,
+  "brightness_hz": 898,
+  "onsets_per_s": 3.16,
+  "preview_start_s": 62.5,
+  "source": "https://mixkit.co (track 430)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 483,
+  "file": "references/sound/music/candidates/mk-483.mp3",
+  "title": "Soul Damage",
+  "author": "Diego Nava",
+  "tags": [
+   "Bass",
+   "Chillout",
+   "Drums",
+   "Electronica",
+   "Motivational",
+   "Positive",
+   "Relaxation",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout",
+   "electronica"
+  ],
+  "bpm": 112.3,
+  "duration_s": 104.2,
+  "brightness_hz": 2221,
+  "onsets_per_s": 5.46,
+  "preview_start_s": 33.7,
+  "source": "https://mixkit.co (track 483)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 486,
+  "file": "references/sound/music/candidates/mk-486.mp3",
+  "title": "Alone",
+  "author": "Diego Nava",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Futuristic",
+   "Melodic",
+   "Positive",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 99.4,
+  "duration_s": 100.8,
+  "brightness_hz": 1145,
+  "onsets_per_s": 6.51,
+  "preview_start_s": 66.1,
+  "source": "https://mixkit.co (track 486)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 555,
+  "file": "references/sound/music/candidates/mk-555.mp3",
+  "title": "South Waves",
+  "author": "Eugenio Mininni",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Futuristic",
+   "Motivational",
+   "Positive",
+   "Synthpop",
+   "Technology"
+  ],
+  "genres": [
+   "electropop"
+  ],
+  "bpm": 117.5,
+  "duration_s": 184.4,
+  "brightness_hz": 2075,
+  "onsets_per_s": 4.56,
+  "preview_start_s": 53.7,
+  "source": "https://mixkit.co (track 555)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 623,
+  "file": "references/sound/music/candidates/mk-623.mp3",
+  "title": "Deep Urban",
+  "author": "Eugenio Mininni",
+  "tags": [
+   "Bass",
+   "Corporate",
+   "Driving",
+   "Drums",
+   "Hypnotic",
+   "Tech House",
+   "Technology"
+  ],
+  "genres": [
+   "house"
+  ],
+  "bpm": 123.0,
+  "duration_s": 288.7,
+  "brightness_hz": 2157,
+  "onsets_per_s": 5.91,
+  "preview_start_s": 163.0,
+  "source": "https://mixkit.co (track 623)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 648,
+  "file": "references/sound/music/candidates/mk-648.mp3",
+  "title": "Electronic Jazz",
+  "author": "Francisco Alvear",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Futuristic",
+   "Industry",
+   "Positive",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 99.4,
+  "duration_s": 153.7,
+  "brightness_hz": 1267,
+  "onsets_per_s": 5.09,
+  "preview_start_s": 28.8,
+  "source": "https://mixkit.co (track 648)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 661,
+  "file": "references/sound/music/candidates/mk-661.mp3",
+  "title": "Fashion 01",
+  "author": "Francisco Alvear",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Hypnotic",
+   "Motivational",
+   "Positive",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 60.1,
+  "duration_s": 131.5,
+  "brightness_hz": 854,
+  "onsets_per_s": 3.04,
+  "preview_start_s": 33.8,
+  "source": "https://mixkit.co (track 661)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 685,
+  "file": "references/sound/music/candidates/mk-685.mp3",
+  "title": "R&B vibes 1",
+  "author": "Grigoriy Nuzhny",
+  "tags": [
+   "Bass",
+   "City",
+   "Drums",
+   "Electronic",
+   "Futuristic",
+   "Motivational",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 184.6,
+  "duration_s": 181.4,
+  "brightness_hz": 1585,
+  "onsets_per_s": 3.22,
+  "preview_start_s": 68.0,
+  "source": "https://mixkit.co (track 685)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 698,
+  "file": "references/sound/music/candidates/mk-698.mp3",
+  "title": "Pop 06",
+  "author": "Grigoriy Nuzhny",
+  "tags": [
+   "Bass",
+   "City",
+   "Drums",
+   "Lounge",
+   "Melodic",
+   "Reflective",
+   "Relaxed"
+  ],
+  "genres": [
+   "downtempo"
+  ],
+  "bpm": 66.3,
+  "duration_s": 153.0,
+  "brightness_hz": 1326,
+  "onsets_per_s": 3.22,
+  "preview_start_s": 59.2,
+  "source": "https://mixkit.co (track 698)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 704,
+  "file": "references/sound/music/candidates/mk-704.mp3",
+  "title": "Pop 11",
+  "author": "Grigoriy Nuzhny",
+  "tags": [
+   "Bass",
+   "Chillout",
+   "Drums",
+   "Electronica",
+   "Lifestyle",
+   "Relaxed",
+   "Warm"
+  ],
+  "genres": [
+   "chillout",
+   "electronica"
+  ],
+  "bpm": 112.3,
+  "duration_s": 174.5,
+  "brightness_hz": 1625,
+  "onsets_per_s": 5.32,
+  "preview_start_s": 69.3,
+  "source": "https://mixkit.co (track 704)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 721,
+  "file": "references/sound/music/candidates/mk-721.mp3",
+  "title": "New Bass 02",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Electronic",
+   "Futuristic",
+   "Hypnotic",
+   "Melodic",
+   "Technology"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 152.0,
+  "duration_s": 96.0,
+  "brightness_hz": 530,
+  "onsets_per_s": 3.85,
+  "preview_start_s": 34.5,
+  "source": "https://mixkit.co (track 721)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 732,
+  "file": "references/sound/music/candidates/mk-732.mp3",
+  "title": "Pop Track 06",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Corporate Music",
+   "Drums",
+   "Futuristic",
+   "Hypnotic",
+   "Instrumental",
+   "Relaxation"
+  ],
+  "genres": [
+   "electronica"
+  ],
+  "bpm": 123.0,
+  "duration_s": 114.2,
+  "brightness_hz": 703,
+  "onsets_per_s": 4.23,
+  "preview_start_s": 71.1,
+  "source": "https://mixkit.co (track 732)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 737,
+  "file": "references/sound/music/candidates/mk-737.mp3",
+  "title": "Hip Hop 01",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Cinematic",
+   "City",
+   "Drums",
+   "Lounge",
+   "Relaxed",
+   "Sensual"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 86.1,
+  "duration_s": 149.0,
+  "brightness_hz": 1906,
+  "onsets_per_s": 4.46,
+  "preview_start_s": 50.7,
+  "source": "https://mixkit.co (track 737)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 741,
+  "file": "references/sound/music/candidates/mk-741.mp3",
+  "title": "Hip Hop 04",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Lifestyle",
+   "Quirky",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 99.4,
+  "duration_s": 103.7,
+  "brightness_hz": 1560,
+  "onsets_per_s": 4.07,
+  "preview_start_s": 66.0,
+  "source": "https://mixkit.co (track 741)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 744,
+  "file": "references/sound/music/candidates/mk-744.mp3",
+  "title": "House 02",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Deep House",
+   "Driving",
+   "Drums",
+   "Fashion",
+   "House",
+   "Hypnotic",
+   "Melodic"
+  ],
+  "genres": [
+   "deep-house",
+   "house"
+  ],
+  "bpm": 123.0,
+  "duration_s": 113.2,
+  "brightness_hz": 956,
+  "onsets_per_s": 5.63,
+  "preview_start_s": 15.7,
+  "source": "https://mixkit.co (track 744)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 745,
+  "file": "references/sound/music/candidates/mk-745.mp3",
+  "title": "House Vibez",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Drums",
+   "EDM",
+   "Fashion",
+   "Hypnotic",
+   "Melodic",
+   "Relaxed"
+  ],
+  "genres": [
+   "house"
+  ],
+  "bpm": 123.0,
+  "duration_s": 111.5,
+  "brightness_hz": 1756,
+  "onsets_per_s": 4.94,
+  "preview_start_s": 64.2,
+  "source": "https://mixkit.co (track 745)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 763,
+  "file": "references/sound/music/candidates/mk-763.mp3",
+  "title": "Lo-Fi 01",
+  "author": "Lily J",
+  "tags": [
+   "Arabic",
+   "Bass",
+   "Chillout",
+   "Cinematic",
+   "Drums",
+   "Electronica",
+   "Futuristic",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout",
+   "electronica"
+  ],
+  "bpm": 99.4,
+  "duration_s": 102.4,
+  "brightness_hz": 790,
+  "onsets_per_s": 3.92,
+  "preview_start_s": 52.4,
+  "source": "https://mixkit.co (track 763)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 764,
+  "file": "references/sound/music/candidates/mk-764.mp3",
+  "title": "Lo-Fi 02",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "City",
+   "Corporate",
+   "Corporate Music",
+   "Drums",
+   "Quirky",
+   "Relaxed"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 83.4,
+  "duration_s": 98.2,
+  "brightness_hz": 862,
+  "onsets_per_s": 2.92,
+  "preview_start_s": 26.2,
+  "source": "https://mixkit.co (track 764)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 766,
+  "file": "references/sound/music/candidates/mk-766.mp3",
+  "title": "Lo-Fi 04",
+  "author": "Lily J",
+  "tags": [
+   "Bass",
+   "Corporate",
+   "Corporate Music",
+   "Drums",
+   "Futuristic",
+   "Relaxed",
+   "Technology"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 215.3,
+  "duration_s": 164.4,
+  "brightness_hz": 572,
+  "onsets_per_s": 2.46,
+  "preview_start_s": 120.9,
+  "source": "https://mixkit.co (track 766)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 770,
+  "file": "references/sound/music/candidates/mk-770.mp3",
+  "title": "Autofahren",
+  "author": "Mauro Urbina",
+  "tags": [
+   "Bass",
+   "Cinematic",
+   "Drums",
+   "Futuristic",
+   "Hypnotic",
+   "Technology"
+  ],
+  "genres": [
+   "deep-house"
+  ],
+  "bpm": 117.5,
+  "duration_s": 284.1,
+  "brightness_hz": 1255,
+  "onsets_per_s": 3.34,
+  "preview_start_s": 226.1,
+  "source": "https://mixkit.co (track 770)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 864,
+  "file": "references/sound/music/candidates/mk-864.mp3",
+  "title": "A Night to Remember",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Contemporary R&B",
+   "Drums",
+   "Insistent",
+   "Melodic",
+   "Relaxed",
+   "Travel"
+  ],
+  "genres": [
+   "house"
+  ],
+  "bpm": 112.3,
+  "duration_s": 101.0,
+  "brightness_hz": 1864,
+  "onsets_per_s": 5.1,
+  "preview_start_s": 65.9,
+  "source": "https://mixkit.co (track 864)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 885,
+  "file": "references/sound/music/candidates/mk-885.mp3",
+  "title": "Time Heals",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Drums",
+   "Fashion",
+   "Futuristic",
+   "Quirky",
+   "Technology"
+  ],
+  "genres": [
+   "chillout"
+  ],
+  "bpm": 136.0,
+  "duration_s": 99.6,
+  "brightness_hz": 3029,
+  "onsets_per_s": 3.67,
+  "preview_start_s": 6.8,
+  "source": "https://mixkit.co (track 885)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 931,
+  "file": "references/sound/music/candidates/mk-931.mp3",
+  "title": "On a Breezy Day",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Bass",
+   "Confident",
+   "Drums",
+   "EDM",
+   "Fashion",
+   "Parties",
+   "Positive"
+  ],
+  "genres": [
+   "electropop"
+  ],
+  "bpm": 123.0,
+  "duration_s": 101.0,
+  "brightness_hz": 2472,
+  "onsets_per_s": 4.33,
+  "preview_start_s": 62.4,
+  "source": "https://mixkit.co (track 931)",
+  "licence": "Mixkit Free License (no attribution)"
+ },
+ {
+  "id": 988,
+  "file": "references/sound/music/candidates/mk-988.mp3",
+  "title": "Day Dreamin' with U",
+  "author": "Michael Ramir C.",
+  "tags": [
+   "Chillout",
+   "Downtempo",
+   "Drums",
+   "Hopeful",
+   "Keyboard",
+   "Melodic",
+   "Reality TV",
+   "Uplifting"
+  ],
+  "genres": [
+   "chillout",
+   "downtempo"
+  ],
+  "bpm": 117.5,
+  "duration_s": 118.0,
+  "brightness_hz": 1817,
+  "onsets_per_s": 3.69,
+  "preview_start_s": 64.2,
+  "source": "https://mixkit.co (track 988)",
+  "licence": "Mixkit Free License (no attribution)"
+ }
+]

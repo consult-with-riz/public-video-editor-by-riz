@@ -1,0 +1,27 @@
+{
+ "01.mp4": {
+  "platform": "linkedin",
+  "creator": "@adamgrant",
+  "link": "https://www.instagram.com/reel/DYAN9yhI4IU/"
+ },
+ "02.mp4": {
+  "platform": "linkedin",
+  "creator": "@alliekmiller",
+  "link": "https://www.instagram.com/reel/DdHibHQzGZy/"
+ },
+ "03.mp4": {
+  "platform": "both",
+  "creator": "@simonsinek",
+  "link": "https://www.instagram.com/reel/Dd4JrmEnBSO/"
+ },
+ "04.mp4": {
+  "platform": "linkedin",
+  "creator": "@morganhousel",
+  "link": "https://www.instagram.com/reel/DO8hcZSiur5/"
+ },
+ "05.mp4": {
+  "platform": "instagram",
+  "creator": "@steven",
+  "link": "https://www.instagram.com/reel/Dc-ho1qgyyK/"
+ }
+}

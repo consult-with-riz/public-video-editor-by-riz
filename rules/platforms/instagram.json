@@ -1,0 +1,20 @@
+{
+ "name": "instagram",
+ "label": "Instagram Reels",
+ "feel": "As energetic as the references. The subcategory's fingerprint is followed as measured.",
+ "status": "Format values are working defaults; check them against a phone before relying on them.",
+ "format": {
+  "default": {"width": 1080, "height": 1920, "aspect": "9:16"},
+  "allowed": ["9:16"],
+  "length_s": {"min": 15, "sweet": [20, 60], "max": 90}
+ },
+ "safe_zone_px": {"top": 250, "bottom": 440, "left": 60, "right": 120,
+                  "note": "Keep captions, faces and key graphics out of these margins: Instagram's header, caption, audio row and buttons sit there."},
+ "measures": {},
+ "set": {},
+ "rules": [
+  "Follow the subcategory fingerprint: pacing, captions, sound and colour as the references do them.",
+  "Captions always on; most people watch muted at first."
+ ],
+ "banned": []
+}

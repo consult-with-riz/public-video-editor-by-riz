@@ -1,0 +1,104 @@
+{
+ "name": "linkedin",
+ "label": "LinkedIn",
+ "feel": "Energetic, not frantic. Same structure as Instagram with the edges filed off: steady cutting, alternating punch-ins, pop-ups that inform, soft sound design, a music bed you can hear. Credible, never sleepy.",
+ "status": "Recalibrated 30 Oct 2026 from Riz's feedback on the first render ('LinkedIn is too calm'). The first profile capped everything at 'clean'; Riz wants energy on LinkedIn too, a notch below Instagram.",
+ "format": {
+  "default": {
+   "width": 1080,
+   "height": 1350,
+   "aspect": "4:5"
+  },
+  "allowed": [
+   "4:5",
+   "1:1",
+   "9:16",
+   "16:9"
+  ],
+  "length_s": {
+   "min": 30,
+   "sweet": [
+    45,
+    90
+   ],
+   "max": 150
+  },
+  "note": "4:5 fills the feed on mobile without being cropped in the preview. Verify current LinkedIn video specs before shipping. 16:9 allowed (3 Dec 2026, Riz asked for a landscape LinkedIn edit of test-11): the split graphics sit side by side (SPLIT_169)."
+ },
+ "safe_zone_px": {
+  "top": 60,
+  "bottom": 120,
+  "left": 60,
+  "right": 60,
+  "note": "LinkedIn overlays little on feed video, but the player controls and captions bar sit at the bottom."
+ },
+ "measures": {
+  "shot_median_s": {
+   "scale": 1.2,
+   "min": 1.4,
+   "why": "A touch longer than Instagram so sentences land."
+  },
+  "shot_mean_s": {
+   "scale": 1.2,
+   "min": 1.6
+  },
+  "cuts_per_10s": {
+   "scale": 0.85,
+   "max": 4.5,
+   "why": "Keep the energy; cut a little less than Instagram."
+  },
+  "punch_in_share": {
+   "min": 0.3,
+   "max": 0.6,
+   "why": "Alternate framings so a walking shot never sits still."
+  },
+  "sound_hit_on_cut_share": {
+   "max": 0.4,
+   "why": "Soft whooshes on section changes, not on every cut."
+  },
+  "caption_duration_median_s": {
+   "min": 0.8,
+   "why": "Short phrases, but readable."
+  },
+  "caption_words_median": {
+   "min": 3,
+   "max": 6
+  },
+  "caption_highlight_word_share": {
+   "max": 0.15,
+   "why": "Key words may stand out."
+  },
+  "saturation": {
+   "scale": 1.0,
+   "max": 140
+  },
+  "intensity_score": {
+   "min": 35,
+   "max": 60,
+   "why": "Moderate: lively, not frantic."
+  }
+ },
+ "set": {
+  "caption_case": "Sentence case",
+  "caption_band": "lower",
+  "audio": "Voice first, music bed clearly audible (about 14 dB under the voice), soft pops and whooshes on pop-ups and section changes.",
+  "loudness_lufs": -16,
+  "transitions": "Hard cuts with alternating punch-ins; zoom or whip transitions between sections only.",
+  "punch_in_zoom_max": 1.15
+ },
+ "rules": [
+  "Same structure and hook as Instagram, without the cold-open montage.",
+  "Alternate framings (punch-ins) so the shot keeps moving.",
+  "Pop-ups that inform: name tags, stat cards, a few emoji on genuine reactions.",
+  "Music bed audible under the voice; soft sound effects on pop-ups and section changes.",
+  "Captions: sentence case, short phrases, key words may stand out."
+ ],
+ "banned": [
+  "glitch or shake effects",
+  "meme inserts",
+  "cold-open montage",
+  "speed ramps",
+  "heavy LUTs or film grain",
+  "zoom punches above 1.15x"
+ ]
+}

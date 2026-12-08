@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden}
+#wrap{position:absolute;left:170px;top:228px;transform:translate(-50%,-50%);}
+#year{font:900 120px/1 -apple-system,"SF Pro Display",sans-serif;letter-spacing:-4px;color:#fff;display:flex;
+  text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.dig{display:inline-block;height:120px;overflow:hidden}
+#col{display:flex;flex-direction:column}
+#col span{height:120px;display:block}
+#strike{position:absolute;left:-6px;top:50%;height:12px;margin-top:-4px;background:#FF4D4D;border-radius:6px;
+  box-shadow:0 3px 12px rgba(0,0,0,.3);transform-origin:left center}
+</style></head><body>
+<div id="wrap"><div id="year"><span>2</span><span>0</span><span>2</span><span class="dig"><span id="col">
+<span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></span></span></div>
+<div id="strike"></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 2.30 -> 9.20. cues (local): "2020" 0.06, "skip" 1.08, "2027" 4.10
+window.DURATION = 6.9;
+const W = () => MG.$('year').getBoundingClientRect().width + 12;
+window.render = (t) => {
+  const r = MG.rise(t, 0.0, 0.32, 50);
+  const out = MG.fall(t, 6.62, 0.26);
+  MG.$('wrap').style.opacity = r.o * out;
+  MG.$('wrap').style.transform = `translate(-50%,-50%) translateY(${r.y}px)`;
+  // strike draws left->right on "skip", retracts right->left before the roll
+  const draw = MG.easeOut(MG.p(t, 1.02, 1.24));
+  const retract = MG.easeInOut(MG.p(t, 3.82, 4.02));
+  const s = MG.$('strike');
+  s.style.width = W() + 'px';
+  s.style.transform = `scaleX(${draw * (1 - retract)})`;
+  // odometer: 0 -> 7 with a soft settle
+  const roll = MG.backOut(MG.p(t, 4.0, 4.55));
+  MG.$('col').style.transform = `translateY(${-roll * 7 * 120}px)`;
+  // colour white -> GitHub green as it lands
+  const g = MG.p(t, 4.25, 4.55);
+  const c = (a, b) => Math.round(MG.lerp(a, b, g));
+  MG.$('year').style.color = `rgb(${c(255, 61)},${c(255, 220)},${c(255, 132)})`;
+};
+window.render(0);
+</script></body></html>

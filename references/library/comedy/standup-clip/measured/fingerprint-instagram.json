@@ -1,0 +1,525 @@
+{
+ "subcategory": "comedy/standup-clip",
+ "platform": "instagram",
+ "reels": [
+  "01",
+  "02",
+  "03",
+  "04"
+ ],
+ "measures": {
+  "intensity_score": {
+   "kind": "number",
+   "median": 16.5,
+   "min": 3.0,
+   "max": 34.0,
+   "agree": false,
+   "values": {
+    "01": 34,
+    "02": 3,
+    "03": 21,
+    "04": 12
+   }
+  },
+  "intensity_band": {
+   "kind": "category",
+   "typical": "clean",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "01": "clean",
+    "02": "clean",
+    "03": "clean",
+    "04": "clean"
+   }
+  },
+  "duration_s": {
+   "kind": "number",
+   "median": 92.305,
+   "min": 43.98,
+   "max": 171.23,
+   "agree": true,
+   "values": {
+    "01": 43.98,
+    "02": 100.73,
+    "03": 83.88,
+    "04": 171.23
+   }
+  },
+  "shot_count": {
+   "kind": "number",
+   "median": 6.5,
+   "min": 5.0,
+   "max": 12.0,
+   "agree": true,
+   "values": {
+    "01": 5,
+    "02": 12,
+    "03": 7,
+    "04": 6
+   }
+  },
+  "shot_median_s": {
+   "kind": "number",
+   "median": 9.065,
+   "min": 5.58,
+   "max": 26.38,
+   "agree": false,
+   "values": {
+    "01": 8.8,
+    "02": 5.58,
+    "03": 9.33,
+    "04": 26.38
+   }
+  },
+  "shot_mean_s": {
+   "kind": "number",
+   "median": 10.385,
+   "min": 8.39,
+   "max": 28.54,
+   "agree": false,
+   "values": {
+    "01": 8.79,
+    "02": 8.39,
+    "03": 11.98,
+    "04": 28.54
+   }
+  },
+  "cuts_per_10s": {
+   "kind": "number",
+   "median": 0.815,
+   "min": 0.29,
+   "max": 1.09,
+   "agree": false,
+   "values": {
+    "01": 0.91,
+    "02": 1.09,
+    "03": 0.72,
+    "04": 0.29
+   }
+  },
+  "first_cut_at_s": {
+   "kind": "number",
+   "median": 10.55,
+   "min": 4.267,
+   "max": 32.233,
+   "agree": false,
+   "values": {
+    "01": 11.767,
+    "02": 4.267,
+    "03": 9.333,
+    "04": 32.233
+   }
+  },
+  "cuts_in_first_3s": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "01": 0,
+    "02": 0,
+    "03": 0,
+    "04": 0
+   }
+  },
+  "first_word_at_s": {
+   "kind": "number",
+   "median": 0.18,
+   "min": 0.0,
+   "max": 2.14,
+   "agree": true,
+   "values": {
+    "01": 0.36,
+    "02": 0.0,
+    "03": 0.0,
+    "04": 2.14
+   }
+  },
+  "jump_cut_share": {
+   "kind": "number",
+   "median": 0.385,
+   "min": 0.17,
+   "max": 0.8,
+   "agree": false,
+   "values": {
+    "01": 0.5,
+    "02": 0.27,
+    "03": 0.17,
+    "04": 0.8
+   }
+  },
+  "punch_in_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "agree": true,
+   "values": {
+    "01": 0.0,
+    "02": 0.0,
+    "03": 0.0,
+    "04": 0.0
+   }
+  },
+  "new_shot_share": {
+   "kind": "number",
+   "median": 0.615,
+   "min": 0.2,
+   "max": 0.83,
+   "agree": false,
+   "values": {
+    "01": 0.5,
+    "02": 0.73,
+    "03": 0.83,
+    "04": 0.2
+   }
+  },
+  "static_shot_share": {
+   "kind": "number",
+   "median": 0.515,
+   "min": 0.0,
+   "max": 1.0,
+   "agree": false,
+   "values": {
+    "01": 0.2,
+    "02": 1.0,
+    "03": 0,
+    "04": 0.83
+   }
+  },
+  "handheld_shot_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.2,
+   "agree": false,
+   "values": {
+    "01": 0.2,
+    "02": 0,
+    "03": 0,
+    "04": 0
+   }
+  },
+  "moving_shot_share": {
+   "kind": "number",
+   "median": 0.3,
+   "min": 0.0,
+   "max": 1.0,
+   "agree": false,
+   "values": {
+    "01": 0.6,
+    "02": 0,
+    "03": 1.0,
+    "04": 0
+   }
+  },
+  "audio_verdict": {
+   "kind": "category",
+   "typical": "voice + laughter",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "01": "voice + laughter",
+    "02": "voice + laughter",
+    "03": "voice + laughter",
+    "04": "voice + laughter"
+   }
+  },
+  "speech_coverage": {
+   "kind": "number",
+   "median": 0.53,
+   "min": 0.38,
+   "max": 0.6,
+   "agree": true,
+   "values": {
+    "01": 0.38,
+    "02": 0.57,
+    "03": 0.6,
+    "04": 0.49
+   }
+  },
+  "words_per_minute": {
+   "kind": "number",
+   "median": 136.5,
+   "min": 130.0,
+   "max": 156.0,
+   "agree": true,
+   "values": {
+    "01": 131,
+    "02": 156,
+    "03": 142,
+    "04": 130
+   }
+  },
+  "pauses_over_0_4s": {
+   "kind": "number",
+   "median": 18.0,
+   "min": 12.0,
+   "max": 47.0,
+   "agree": true,
+   "values": {
+    "01": 13,
+    "02": 23,
+    "03": 12,
+    "04": 47
+   }
+  },
+  "tempo_bpm": {
+   "values": {
+    "01": null,
+    "02": null,
+    "03": null,
+    "04": null
+   },
+   "kind": "empty"
+  },
+  "cuts_on_beat_share": {
+   "values": {
+    "01": null,
+    "02": null,
+    "03": null,
+    "04": null
+   },
+   "kind": "empty"
+  },
+  "cuts_on_beat_lift": {
+   "values": {
+    "01": null,
+    "02": null,
+    "03": null,
+    "04": null
+   },
+   "kind": "empty"
+  },
+  "sound_hit_on_cut_share": {
+   "kind": "number",
+   "median": 0.045,
+   "min": 0.0,
+   "max": 0.5,
+   "agree": false,
+   "values": {
+    "01": 0.0,
+    "02": 0.09,
+    "03": 0.5,
+    "04": 0.0
+   }
+  },
+  "loudness_lufs": {
+   "kind": "number",
+   "median": -14.1,
+   "min": -14.2,
+   "max": -8.5,
+   "agree": true,
+   "values": {
+    "01": -8.5,
+    "02": -14.1,
+    "03": -14.2,
+    "04": -14.1
+   }
+  },
+  "caption_on_screen_share": {
+   "kind": "number",
+   "median": 0.715,
+   "min": 0.66,
+   "max": 0.76,
+   "agree": true,
+   "values": {
+    "01": 0.66,
+    "02": 0.68,
+    "03": 0.75,
+    "04": 0.76
+   }
+  },
+  "caption_words_median": {
+   "kind": "number",
+   "median": 4.5,
+   "min": 2.5,
+   "max": 7.0,
+   "agree": false,
+   "values": {
+    "01": 2.5,
+    "02": 7.0,
+    "03": 4.0,
+    "04": 5.0
+   }
+  },
+  "caption_duration_median_s": {
+   "kind": "number",
+   "median": 1.5,
+   "min": 0.8,
+   "max": 2.0,
+   "agree": false,
+   "values": {
+    "01": 0.8,
+    "02": 2.0,
+    "03": 1.2,
+    "04": 1.8
+   }
+  },
+  "caption_band": {
+   "kind": "category",
+   "typical": "middle",
+   "agreement": 0.75,
+   "agree": true,
+   "values": {
+    "01": "middle",
+    "02": "middle",
+    "03": "middle",
+    "04": "lower"
+   }
+  },
+  "caption_case": {
+   "kind": "category",
+   "typical": "mixed",
+   "agreement": 0.5,
+   "agree": false,
+   "values": {
+    "01": "mixed",
+    "02": "ALL CAPS",
+    "03": "mixed",
+    "04": "lowercase"
+   }
+  },
+  "caption_line_height_px": {
+   "kind": "number",
+   "median": 86.5,
+   "min": 66.0,
+   "max": 122.0,
+   "agree": false,
+   "values": {
+    "01": 98,
+    "02": 66,
+    "03": 122,
+    "04": 75
+   }
+  },
+  "caption_highlight_colour": {
+   "kind": "category",
+   "typical": "#e0c020",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "01": "#e0c020",
+    "02": null,
+    "03": null,
+    "04": null
+   }
+  },
+  "caption_highlight_word_share": {
+   "kind": "number",
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.4,
+   "agree": false,
+   "values": {
+    "01": 0.4,
+    "02": 0.0,
+    "03": 0.0,
+    "04": 0.0
+   }
+  },
+  "captions_follow_speech": {
+   "kind": "number",
+   "median": 0.87,
+   "min": 0.84,
+   "max": 0.89,
+   "agree": true,
+   "values": {
+    "01": 0.84,
+    "02": 0.85,
+    "03": 0.89,
+    "04": 0.89
+   }
+  },
+  "has_title_card": {
+   "kind": "category",
+   "typical": "no",
+   "agreement": 1.0,
+   "agree": true,
+   "values": {
+    "01": false,
+    "02": false,
+    "03": false,
+    "04": false
+   }
+  },
+  "brightness": {
+   "kind": "number",
+   "median": 48.25,
+   "min": 34.0,
+   "max": 51.4,
+   "agree": true,
+   "values": {
+    "01": 49.4,
+    "02": 34.0,
+    "03": 47.1,
+    "04": 51.4
+   }
+  },
+  "contrast": {
+   "kind": "number",
+   "median": 44.25,
+   "min": 43.2,
+   "max": 57.5,
+   "agree": true,
+   "values": {
+    "01": 44.8,
+    "02": 43.7,
+    "03": 43.2,
+    "04": 57.5
+   }
+  },
+  "saturation": {
+   "kind": "number",
+   "median": 128.15,
+   "min": 103.3,
+   "max": 185.8,
+   "agree": false,
+   "values": {
+    "01": 149.6,
+    "02": 103.3,
+    "03": 106.7,
+    "04": 185.8
+   }
+  },
+  "warmth": {
+   "kind": "number",
+   "median": -2.3,
+   "min": -11.9,
+   "max": 14.0,
+   "agree": false,
+   "values": {
+    "01": 14.0,
+    "02": 6.8,
+    "03": -11.9,
+    "04": -11.4
+   }
+  },
+  "shadows_p5": {
+   "kind": "number",
+   "median": 4.55,
+   "min": 0.0,
+   "max": 6.2,
+   "agree": false,
+   "values": {
+    "01": 6.2,
+    "02": 0.0,
+    "03": 3.1,
+    "04": 6.0
+   }
+  }
+ },
+ "odd_one_out": {
+  "reel": "04",
+  "score": 0.15,
+  "all_scores": {
+   "01": 0.08,
+   "02": 0.08,
+   "03": 0.04,
+   "04": 0.15
+  },
+  "flag": false
+ }
+}

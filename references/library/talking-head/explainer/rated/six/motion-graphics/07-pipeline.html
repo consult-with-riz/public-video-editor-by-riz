@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden;font-family:-apple-system,"SF Pro Text",sans-serif}
+#card{position:absolute;left:40px;top:1036px;width:1000px;height:186px;border-radius:14px;
+  background:rgba(13,17,23,.93);border:1px solid #30363d;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#track{position:absolute;left:100px;top:66px;width:800px;height:4px;border-radius:2px;background:#30363d}
+#fill{position:absolute;left:0;top:0;height:4px;border-radius:2px;background:#3DDC84;box-shadow:0 0 10px rgba(61,220,132,.7)}
+#dot{position:absolute;top:58px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;box-shadow:0 0 16px 4px rgba(61,220,132,.9)}
+.node{position:absolute;top:24px;width:160px;margin-left:-80px;text-align:center}
+.ic{width:84px;height:84px;margin:0 auto;border-radius:50%;background:#161b22;border:3px solid #30363d;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.ic svg{width:38px;height:38px}
+.lb{margin-top:12px;font:700 21px -apple-system,sans-serif;color:#8b949e;white-space:nowrap}
+.ring{position:absolute;left:50%;top:42px;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:3px solid #3DDC84;opacity:0}
+#site{position:absolute;left:770px;top:150px;width:270px;border-radius:12px;overflow:hidden;border:1px solid #30363d;box-shadow:0 18px 40px rgba(0,0,0,.4);background:#fff}
+#site .bar{height:26px;background:#1f242b;display:flex;align-items:center;gap:6px;padding:0 10px}
+#site .bar i{width:9px;height:9px;border-radius:50%;background:#484f58}
+#site .bar b{margin-left:8px;font:600 12px ui-monospace,"SF Mono",Menlo,monospace;color:#c9d1d9}
+#site img{display:block;width:270px}
+#live{position:absolute;right:12px;top:38px;background:#3DDC84;color:#0d1117;font:800 15px -apple-system,sans-serif;padding:4px 10px;border-radius:999px;letter-spacing:.5px}
+</style></head><body>
+<div id="site"><div class="bar"><i></i><i></i><i></i><b>consultwithriz.com</b></div><img src="../assets/crop-site-hero.png"><div id="live">● LIVE</div></div>
+<div id="card"><div id="track"><div id="fill"></div></div><div id="dot"></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 235.20 -> 250.00. cues (local): "Claude Code" 0.18, "clone" 1.86, "changes" 5.50, "push" 6.48,
+// "detects the changes on my website and pushes them live" 8.6 -> 13.18 ("live.")
+window.DURATION = 14.8;
+const ico = {
+  term: '<svg viewBox="0 0 24 24" fill="none" stroke="C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7l5 5-5 5M12 18h7"/></svg>',
+  down: '<svg viewBox="0 0 24 24" fill="none" stroke="C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  edit: '<svg viewBox="0 0 24 24" fill="none" stroke="C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>',
+  up: '<svg viewBox="0 0 24 24" fill="none" stroke="C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V9M7 14l5-5 5 5M5 4h14"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="C" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></svg>'
+};
+const N = [['term', 'Claude Code', 0.15], ['down', 'clone', 1.82], ['edit', 'change', 5.45], ['up', 'push', 6.42], ['globe', 'live', 13.1]];
+const X = (i) => 100 + i * 200;
+N.forEach(([k, l], i) => { const d = document.createElement('div'); d.className = 'node'; d.id = 'n' + i; d.style.left = X(i) + 'px';
+  d.innerHTML = `<div class="ring"></div><div class="ic">${ico[k]}</div><div class="lb">${l}</div>`; MG.$('card').appendChild(d); });
+window.render = (t) => {
+  const r = MG.rise(t, 0.0, 0.36, 46), out = MG.fall(t, 14.52, 0.26);
+  Object.assign(MG.$('card').style, { opacity: r.o * out, transform: `translateY(${r.y}px)` });
+  N.forEach(([k, , at], i) => {
+    const on = MG.p(t, at, at + 0.25), n = MG.$('n' + i);
+    const c = on > 0.5 ? (i === 4 ? '#0d1117' : '#3DDC84') : '#8b949e';
+    n.querySelector('.ic').innerHTML = ico[k].replace(/C/g, c);
+    n.querySelector('.ic').style.borderColor = on > 0.5 ? '#3DDC84' : '#30363d';
+    n.querySelector('.ic').style.background = (i === 4 && on > 0.5) ? '#3DDC84' : '#161b22';
+    n.querySelector('.ic').style.transform = `scale(${on > 0 ? MG.lerp(0.85, 1, MG.backOut(on)) : 1})`;
+    n.querySelector('.lb').style.color = on > 0.5 ? '#e6edf3' : '#8b949e';
+    const pr = MG.p(t, at + 0.05, at + 0.75);
+    Object.assign(n.querySelector('.ring').style, { opacity: (pr > 0 && pr < 1) ? 1 - pr : 0, transform: `scale(${1 + 0.6 * pr})` });
+  });
+  // the line fills node to node as each step happens; push -> live is the long automatic stretch
+  const seg = (i) => (X(i) - 100);
+  let f = 0;
+  if (t < 1.82) f = seg(1) * MG.easeInOut(MG.p(t, 0.4, 1.82));
+  else if (t < 5.45) f = seg(1) + 200 * MG.easeInOut(MG.p(t, 4.6, 5.45));
+  else if (t < 6.42) f = seg(2) + 200 * MG.easeInOut(MG.p(t, 5.8, 6.42));
+  else f = seg(3) + 200 * MG.easeInOut(MG.p(t, 8.6, 13.1));
+  MG.$('fill').style.width = f + 'px';
+  const dot = MG.$('dot'); dot.style.left = (100 + f) + 'px';
+  dot.style.opacity = (t > 8.5 && t < 13.15) ? 1 : 0;
+  // the live site pops in beside his head when it goes live
+  const s = MG.backOut(MG.p(t, 13.15, 13.5)), so = MG.p(t, 13.15, 13.3) * out;
+  Object.assign(MG.$('site').style, { opacity: so, transform: `scale(${MG.lerp(0.8, 1, s)})`, transformOrigin: 'center bottom' });
+};
+window.render(0);
+</script></body></html>

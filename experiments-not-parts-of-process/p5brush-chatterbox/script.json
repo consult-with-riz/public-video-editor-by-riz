@@ -1,0 +1,14 @@
+{
+  "title": "You don't have a money problem. You have a timing problem.",
+  "lines": [
+    {"id": "hook",     "text": "Most people don't have a money problem. They have a timing problem.", "pause": 0.5},
+    {"id": "month",    "text": "Salary lands on the first. By the twentieth, it's gone.", "pause": 0.3},
+    {"id": "leak",     "text": "Rent, food, a few things you didn't plan. And whatever is left, if anything is left, you call savings.", "pause": 0.5},
+    {"id": "back",     "text": "That's backwards.", "pause": 0.4},
+    {"id": "biz",      "text": "Any business that treats profit as whatever's left at the end doesn't stay in business for long. Your salary works the same way.", "pause": 0.5},
+    {"id": "move",     "text": "The day it lands, move a fixed amount out. Ten percent. Fifteen if you can. Into an account you don't look at.", "pause": 0.4},
+    {"id": "rest",     "text": "Then spend the rest without guilt. That's the whole budget.", "pause": 0.5},
+    {"id": "year",     "text": "Do it for a year and you'll have something most people don't. Not a fortune. Options.", "pause": 0.5},
+    {"id": "no",       "text": "Because the day someone tells you your job is gone, that account is the difference between taking whatever they offer, and saying no.", "pause": 1.2}
+  ]
+}

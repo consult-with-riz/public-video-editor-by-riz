@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:transparent;overflow:hidden;font-family:-apple-system,"SF Pro Text",sans-serif}
+.panel{position:absolute;top:1030px;width:440px;height:196px;box-sizing:border-box;padding:16px 20px;border-radius:14px;
+  background:rgba(13,17,23,.93);border:1px solid #30363d;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#e6edf3}
+#gh{left:40px} #dr{right:40px}
+.hd{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;margin-bottom:10px;white-space:nowrap}
+.hd small{font:600 15px ui-monospace,"SF Mono",Menlo,monospace;color:#8b949e}
+.row{display:flex;align-items:center;gap:12px;height:40px;border-top:1px solid #21262d;font-size:21px}
+.row svg{width:24px;height:24px;flex:none}
+.nm{position:relative;height:28px;overflow:hidden;flex:1}
+.nm div{height:28px;line-height:28px}
+#eq{position:absolute;left:540px;top:1128px;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#3DDC84;
+  color:#0d1117;font:900 40px/64px -apple-system,sans-serif;text-align:center;box-shadow:0 8px 24px rgba(61,220,132,.45)}
+#tag{display:inline-block;margin-left:auto;padding:3px 10px;border-radius:999px;background:rgba(61,220,132,.15);color:#3DDC84;
+  font:700 15px ui-monospace,"SF Mono",Menlo,monospace;border:1px solid rgba(61,220,132,.5)}
+</style></head><body>
+<div class="panel" id="gh"><div class="hd"><svg viewBox="0 0 16 16" width="26" height="26" fill="#e6edf3"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub <small>consult-with-riz-website</small></div>
+<div class="row" id="g0"></div><div class="row" id="g1"></div><div class="row" id="g2"></div></div>
+<div id="eq">=</div>
+<div class="panel" id="dr"><div class="hd">Google Drive<span id="tag">&lt;/&gt; for code</span></div>
+<div class="row" id="d0"></div><div class="row" id="d1"></div><div class="row" id="d2"></div></div>
+<script src="mg.js"></script>
+<script>
+// timeline 85.90 -> 91.03. cues (local): "GitHub" 0.10, "Google Drive" 2.40, "code" 4.06
+window.DURATION = 5.13;
+const folder = (c) => `<svg viewBox="0 0 24 24"><path fill="${c}" d="M2 6a2 2 0 0 1 2-2h5.2l2 2H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg>`;
+const GH = ['app', 'components', 'lib'], DR = ['Proposals', 'Finance', 'Team docs'];
+GH.forEach((n, i) => MG.$('g' + i).innerHTML = folder('#54aeff') + `<div class="nm"><div>${n}</div></div>`);
+DR.forEach((n, i) => MG.$('d' + i).innerHTML = folder('#8b949e') + `<div class="nm"><div class="col"><div>${n}</div><div>${GH[i]}</div></div></div>`);
+window.render = (t) => {
+  const out = MG.fall(t, 4.88, 0.24);
+  const a = MG.rise(t, 0.05, 0.35, 44), b = MG.rise(t, 2.35, 0.35, 44);
+  Object.assign(MG.$('gh').style, { opacity: a.o * out, transform: `translateY(${a.y}px)` });
+  Object.assign(MG.$('dr').style, { opacity: b.o * out, transform: `translateY(${b.y}px)` });
+  const e = MG.backOut(MG.p(t, 2.2, 2.5));
+  Object.assign(MG.$('eq').style, { opacity: MG.p(t, 2.2, 2.32) * out, transform: `scale(${e})` });
+  // "for code": Drive's folders roll into the repo's folders, one after another, and turn GitHub blue
+  DR.forEach((_, i) => {
+    const k = MG.easeInOut(MG.p(t, 3.98 + i * 0.09, 4.3 + i * 0.09));
+    const row = MG.$('d' + i);
+    row.querySelector('.col').style.transform = `translateY(${-28 * k}px)`;
+    row.querySelector('path').setAttribute('fill', k > 0.5 ? '#54aeff' : '#8b949e');
+  });
+  const g = MG.backOut(MG.p(t, 3.95, 4.25));
+  Object.assign(MG.$('tag').style, { opacity: MG.p(t, 3.95, 4.05), transform: `scale(${g})` });
+};
+window.render(0);
+</script></body></html>

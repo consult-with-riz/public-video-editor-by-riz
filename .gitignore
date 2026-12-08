@@ -1,0 +1,53 @@
+# Reference reels are other creators' content: they stay on this machine, never in git
+references/library/**/refs/*
+!references/library/**/refs/.gitkeep
+*.mp4
+*.mov
+*.m4v
+.DS_Store
+
+# analysis output holds frames and transcripts of other creators' reels: local only
+references/library/**/analysis/
+
+# Riz's own posted reels (the riz/ reference tier): video and analysis stay local like refs/; riz/refs.json is committed
+references/library/*/*/riz/*
+!references/library/*/*/riz/refs.json
+engine/analysis-out/
+engine/tests/fixtures/*.mp4
+.venv/
+__pycache__/
+
+# reels for subcategories not yet in the library
+staging/
+
+# your raw footage and edits: local only
+shoots/
+
+# licensed audio files stay local (Mixkit licence: no redistribution as standalone files); the catalog is committed
+references/sound/music/**/*.mp3
+references/sound/sfx/*.mp3
+
+# graphics references are other creators' reels: local only
+references/graphics/refs/*
+!references/graphics/refs/.gitkeep
+references/graphics/measured/
+
+# earshot is a separate repo (Leonxlnx/earshot) kept here for reference
+engine/earshot/
+
+# rebuildable installs
+node_modules/
+
+# finished-edit hand-overs (audio and graphics clips) stay local like shoots/
+Edits hand-overs
+
+# big or personal media: the music loop master, and experiment outputs (renders, stills, Riz's voice samples)
+references/sound/music/loops/*.wav
+experiments-not-parts-of-process/**/*.wav
+experiments-not-parts-of-process/**/*.m4a
+experiments-not-parts-of-process/**/*.mp3
+experiments-not-parts-of-process/**/*.png
+experiments-not-parts-of-process/**/*.jpg
+# third-party repos cloned for experiments (their own git history)
+experiments-not-parts-of-process/p5brush-chatterbox/chatterbox/
+experiments-not-parts-of-process/p5brush-chatterbox/p5.brush/

@@ -1,0 +1,5 @@
+{
+ "01.mp4": {"platform": "instagram", "creator": "@", "link": "", "note": "platform: instagram, linkedin or both"},
+ "02.mp4": {"platform": "linkedin", "creator": "@", "link": ""},
+ "03.mp4": {"platform": "both", "creator": "@", "link": ""}
+}

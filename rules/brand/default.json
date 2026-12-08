@@ -1,0 +1,94 @@
+{
+ "name": "default",
+ "note": "Placeholder brand until Riz sets his own. Every font, colour and caption style the editor uses comes from a brand file like this one; the future UI writes these files.",
+ "fonts": {
+  "sans": {
+   "family": "Inter Tight",
+   "weights": [
+    600,
+    800
+   ]
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "style": "italic"
+  }
+ },
+ "colours": {
+  "text": "#FFFFFF",
+  "accent": "#FFD400",
+  "caption_box": "rgba(20,20,20,0.55)"
+ },
+ "captions": {
+  "instagram": {
+   "style": "bold-shadow",
+   "size_px": 66,
+   "box": false,
+   "emphasis": "italic serif"
+  },
+  "linkedin": {
+   "style": "clean-shadow",
+   "size_px": 48,
+   "box": false,
+   "emphasis": "italic serif"
+  },
+  "youtube": {
+   "style": "clean-shadow",
+   "size_px": 48,
+   "box": false,
+   "emphasis": "italic serif"
+  }
+ },
+ "speaker_turns": "dash",
+ "title": {
+  "position": "top",
+  "lead_in": "bold sans",
+  "body": "italic serif",
+  "hold_s": 3.5
+ },
+ "motion": {
+  "reveal": "masked rise, expo-out, words staggered 0.05s",
+  "stickers": "die-cut white outline, overshoot then settle",
+  "out": "eased in, 0.3s"
+ },
+ "sound": {
+  "note": "Riz picked these by ear on 5 Nov (sampler on test-5, his voice only, each sound on the real moment). A role is a job a sound does; the director uses the role's sound by default and names a different one only with a reason. db is the cue level in the cut file (the file peaks at -1 dBFS, so db+1 is the peak). Levels re-set 5 Nov after the first render with music: Riz picked them with no music under, so the jump tick (-19) vanished under a bed: -7 clears the music by 4 dB (it is a 0.07s transient, so the 0.4s level check dilutes it) and is still a soft air tick; the step swish -14; the turn sub drop -17 (it ran 4 dB over the voice at -12).",
+  "roles": {
+   "step": {
+    "sound": "es-swish-soft",
+    "db": -14,
+    "when": "framing step: under a punch-in or zoom change"
+   },
+   "jump": {
+    "sound": "es-hover-tick-air",
+    "db": -7,
+    "when": "plain jump cut: a near-silent tick that marks the beat"
+   },
+   "arrive": {
+    "sound": "es-riser-snatch",
+    "db": -16,
+    "when": "a graphic arrives: a short lift into it"
+   },
+   "label": {
+    "sound": "es-knock-wood",
+    "db": -11,
+    "when": "a label or element lands on a graphic (Riz: wants louder than -16)"
+   },
+   "turn": {
+    "sound": "es-pro-sub-drop-soft",
+    "db": -17,
+    "when": "the turn: the line the reel is built for"
+   },
+   "payoff": {
+    "sound": "es-reverse-swell-dark",
+    "db": -14,
+    "when": "a swell that pulls into the last line, with the music out"
+   },
+   "ending": {
+    "sound": "es-cut-hit-air",
+    "db": -12,
+    "when": "a hard-cut ending: on the cut to black"
+   }
+  }
+ }
+}

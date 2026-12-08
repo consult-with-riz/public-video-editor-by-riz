@@ -1,0 +1,286 @@
+{
+ "subcategory": "comedy/standup-clip",
+ "platform": "instagram",
+ "basis": "4 references tagged instagram",
+ "feel": "As energetic as the references. The subcategory's fingerprint is followed as measured.",
+ "format": {
+  "default": {
+   "width": 1080,
+   "height": 1920,
+   "aspect": "9:16"
+  },
+  "allowed": [
+   "9:16"
+  ],
+  "length_s": {
+   "min": 15,
+   "sweet": [
+    20,
+    60
+   ],
+   "max": 90
+  }
+ },
+ "safe_zone_px": {
+  "top": 250,
+  "bottom": 440,
+  "left": 60,
+  "right": 120,
+  "note": "Keep captions, faces and key graphics out of these margins: Instagram's header, caption, audio row and buttons sit there."
+ },
+ "targets": {
+  "intensity_score": {
+   "target": 16.5,
+   "min": 3.0,
+   "max": 34.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "intensity_band": {
+   "target": "clean",
+   "from": "references",
+   "references_agree": true
+  },
+  "duration_s": {
+   "target": 92.305,
+   "min": 43.98,
+   "max": 171.23,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_count": {
+   "target": 6.5,
+   "min": 5.0,
+   "max": 12.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "shot_median_s": {
+   "target": 9.065,
+   "min": 5.58,
+   "max": 26.38,
+   "from": "references",
+   "references_agree": false
+  },
+  "shot_mean_s": {
+   "target": 10.385,
+   "min": 8.39,
+   "max": 28.54,
+   "from": "references",
+   "references_agree": false
+  },
+  "cuts_per_10s": {
+   "target": 0.815,
+   "min": 0.29,
+   "max": 1.09,
+   "from": "references",
+   "references_agree": false
+  },
+  "first_cut_at_s": {
+   "target": 10.55,
+   "min": 4.267,
+   "max": 32.233,
+   "from": "references",
+   "references_agree": false
+  },
+  "cuts_in_first_3s": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "first_word_at_s": {
+   "target": 0.18,
+   "min": 0.0,
+   "max": 2.14,
+   "from": "references",
+   "references_agree": true
+  },
+  "jump_cut_share": {
+   "target": 0.385,
+   "min": 0.17,
+   "max": 0.8,
+   "from": "references",
+   "references_agree": false
+  },
+  "punch_in_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "new_shot_share": {
+   "target": 0.615,
+   "min": 0.2,
+   "max": 0.83,
+   "from": "references",
+   "references_agree": false
+  },
+  "static_shot_share": {
+   "target": 0.515,
+   "min": 0.0,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "handheld_shot_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.2,
+   "from": "references",
+   "references_agree": false
+  },
+  "moving_shot_share": {
+   "target": 0.3,
+   "min": 0.0,
+   "max": 1.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "audio_verdict": {
+   "target": "voice + laughter",
+   "from": "references",
+   "references_agree": true
+  },
+  "speech_coverage": {
+   "target": 0.53,
+   "min": 0.38,
+   "max": 0.6,
+   "from": "references",
+   "references_agree": true
+  },
+  "words_per_minute": {
+   "target": 136.5,
+   "min": 130.0,
+   "max": 156.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "pauses_over_0_4s": {
+   "target": 18.0,
+   "min": 12.0,
+   "max": 47.0,
+   "from": "references",
+   "references_agree": true
+  },
+  "sound_hit_on_cut_share": {
+   "target": 0.045,
+   "min": 0.0,
+   "max": 0.5,
+   "from": "references",
+   "references_agree": false
+  },
+  "loudness_lufs": {
+   "target": -14.1,
+   "min": -14.2,
+   "max": -8.5,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_on_screen_share": {
+   "target": 0.715,
+   "min": 0.66,
+   "max": 0.76,
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_words_median": {
+   "target": 4.5,
+   "min": 2.5,
+   "max": 7.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_duration_median_s": {
+   "target": 1.5,
+   "min": 0.8,
+   "max": 2.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_band": {
+   "target": "middle",
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_case": {
+   "target": "mixed",
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_line_height_px": {
+   "target": 86.5,
+   "min": 66.0,
+   "max": 122.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "caption_highlight_colour": {
+   "target": "#e0c020",
+   "from": "references",
+   "references_agree": true
+  },
+  "caption_highlight_word_share": {
+   "target": 0.0,
+   "min": 0.0,
+   "max": 0.4,
+   "from": "references",
+   "references_agree": false
+  },
+  "captions_follow_speech": {
+   "target": 0.87,
+   "min": 0.84,
+   "max": 0.89,
+   "from": "references",
+   "references_agree": true
+  },
+  "has_title_card": {
+   "target": "no",
+   "from": "references",
+   "references_agree": true
+  },
+  "brightness": {
+   "target": 48.25,
+   "min": 34.0,
+   "max": 51.4,
+   "from": "references",
+   "references_agree": true
+  },
+  "contrast": {
+   "target": 44.25,
+   "min": 43.2,
+   "max": 57.5,
+   "from": "references",
+   "references_agree": true
+  },
+  "saturation": {
+   "target": 128.15,
+   "min": 103.3,
+   "max": 185.8,
+   "from": "references",
+   "references_agree": false
+  },
+  "warmth": {
+   "target": -2.3,
+   "min": -11.9,
+   "max": 14.0,
+   "from": "references",
+   "references_agree": false
+  },
+  "shadows_p5": {
+   "target": 4.55,
+   "min": 0.0,
+   "max": 6.2,
+   "from": "references",
+   "references_agree": false
+  }
+ },
+ "rules": [
+  "Follow the subcategory fingerprint: pacing, captions, sound and colour as the references do them.",
+  "Captions always on; most people watch muted at first."
+ ],
+ "banned": [],
+ "platform_status": "Format values are working defaults; check them against a phone before relying on them."
+}

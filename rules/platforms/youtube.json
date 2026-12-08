@@ -1,0 +1,18 @@
+{
+ "name": "youtube",
+ "label": "YouTube (long form, 16:9)",
+ "feel": "A person talking to you, edited so it never drags: dead air out, the career story compressed, a framing change now and then, one graphic where the argument needs a picture. Calmer than a reel; nothing performs.",
+ "status": "First profile, 18 Nov 2026 (test-7). Values are working defaults, not measured from references yet.",
+ "format": {"default": {"width": 1920, "height": 1080, "aspect": "16:9"}, "allowed": ["16:9"], "length_s": {"min": 60, "sweet": [180, 600], "max": 1800}},
+ "safe_zone_px": {"top": 60, "bottom": 140, "left": 80, "right": 80, "note": "The player's progress bar and controls sit at the bottom."},
+ "measures": {
+  "cuts_per_10s": {"scale": 0.4, "max": 2.5, "why": "Jump cuts on pauses and restarts, not a reel's rhythm."},
+  "punch_in_share": {"min": 0.15, "max": 0.35, "why": "A framing change every so often so a long take doesn't sit still."},
+  "caption_words_median": {"min": 6, "max": 10}
+ },
+ "set": {"caption_case": "Sentence case", "caption_band": "lower", "loudness_lufs": -14, "punch_in_zoom_max": 1.2,
+         "audio": "Voice only unless a bed earns its place; effects only on graphics.",
+         "captions": "Not burned in: upload the SRT as closed captions."},
+ "rules": ["Open on the claim, not a disclaimer.", "No burned-in captions; ship captions.srt for YouTube CC.", "Graphics only where the argument needs a picture or the proof is real."],
+ "banned": ["cold-open montage", "meme inserts", "glitch or shake effects"]
+}
